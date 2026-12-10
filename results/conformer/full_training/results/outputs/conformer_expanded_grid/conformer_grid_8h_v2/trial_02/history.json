@@ -1,0 +1,864 @@
+{
+  "evaluations": [
+    {
+      "epoch": 1,
+      "stage": "mixed",
+      "train_objective": 4.549449332334989,
+      "train_ctc_loss": 2.8761187714552947,
+      "aux_ce": 2.223861202308676,
+      "mean_aux_weight": 0.7506919072466953,
+      "optimizer_steps": 222,
+      "amp_skips": 4,
+      "dev": {
+        "wer": 0.9790061924180637,
+        "cer": 0.8175736063941166,
+        "word_errors": 6482,
+        "reference_words": 6621,
+        "character_errors": 32017,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 2.541586348884984,
+        "blank_frame_ratio": 0.8577382106166754,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.4720675115870798,
+        "mean_blank_logit_margin": 1.1118143723539375,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": " co dita po p da de doiã vad cd da i iv"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": " dsns do do doi s coda nção iaç ds intovcotadaidama tei coid das mend i p"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "aas e dntns s  dad contspando tando d"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": " teeno portiid do deidas o içt po e cpecdi da co pot copdo o vin co posas o tao o do p o odntsas po p"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "inindatida damess d datada a coitai a o çã dav t"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.9754464285714286,
+        "cer": 0.8045148895292987,
+        "word_errors": 1311,
+        "reference_words": 1344,
+        "character_errors": 6700,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 2.498872011899948,
+        "blank_frame_ratio": 0.8237921536514554,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.44572972445550807,
+        "mean_blank_logit_margin": 0.9779235878464968,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "ns o dida sicoadieeeo doi cdo s deo poãida ãotata paidam do ivs cos  dads o çãdo  aratn pei d oscoias a d"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "ed ns dendea to dentoc d enominas e taad o entamamen da  s da ds das co asoeatado dacc o d tio"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "ã ocdaivosn s a pem oda são do sodei docond tn dannsa c"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "e ddiiação de ação oi poddda de ta  pda apda a de conctii csça di"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "to vei ppd i d idd do ds osção dids coaidddaveinão detpod pp da"
+          }
+        ]
+      },
+      "epoch_seconds": 47.20717632800006,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    },
+    {
+      "epoch": 2,
+      "stage": "mixed",
+      "train_objective": 2.78942191052635,
+      "train_ctc_loss": 2.154593268788092,
+      "aux_ce": 2.646696701472486,
+      "mean_aux_weight": 0.2501381973906614,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.9447213411871318,
+        "cer": 0.5247057021015806,
+        "word_errors": 6255,
+        "reference_words": 6621,
+        "character_errors": 20548,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 2.153892619986283,
+        "blank_frame_ratio": 0.3791570902445103,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.3426057997740972,
+        "mean_blank_logit_margin": -0.25214949835407385,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "ncimis omensa ovaripel paentpratopação gjral que e de amaáticando nevinos e qeifo osverenescendao pa da tizas qurên os óvis"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": "ese quegigende cnieras ecias e tados o ericontos prtugnsfo ficara meis pobosem da s minlicin a semcomençã quice e nal mogos de ento fovo quera conte da meio de cive de emimntr ipo rial petrabariador e qeginci estatos menos reropr"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "parieça doe ementoo enoe iments a cêrageste pas que ter de e osn qe ra pontro contoes em parecem prtenos ento ado a remãora"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "posteno emco porent ncintida des do demeiridaçõo renização paravon qes e tass partiocealistaesinano ce comaes prda paden o ejáira ise da pag não tes  par so prtar pobarend o governo do queidoe e ninamentoe em confino comenda çesconceta ão governo einpola da pmporlo o aemente es comprmis"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "ciuenta aciventames e civentamensteresqeente as e recsa pso s antads apolitaçõe parporfuno o sentetaro sãrecolatrnção oreçament des asceiqo qurvement paquenço"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.9330357142857143,
+        "cer": 0.48162824207492794,
+        "word_errors": 1254,
+        "reference_words": 1344,
+        "character_errors": 4011,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 1.9184825718402863,
+        "blank_frame_ratio": 0.32673267326732675,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.298979785981381,
+        "mean_blank_logit_margin": -0.5755067856697123,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "e nunotes povo da cenas asgmíis a clante inceica govento teroecento a porçãno egene i abais olimente grgeda  mes e de pase ser o parsoese do stadose ense cidação ensti ai fe ta partigamnto vidades arbaicis terçõeste o demperas oalaliração asgemias m ra prntrios cemaivi to tosastsosaneciência mnizeticas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "se preseiente csemistament emento ter itaride e ament esinalcese paros atrvação eseo cento a raleirdar o fentpassomamenta pasta e cseras mas omação ecenta a dazeigas m cordreo oescecti centor"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": " temos al vomostproodaçõ derelativamente aaos cplnos a veginais a temente sou estão quepaestarmaa landoraçãopran dienqe ese clanção der fonlamenti po tantos em petento qe cicompcoão ra vemndoe tanoe tambataerir no csro contiu"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "eescesa enmpari o pueoso raritulização denfrmação s osurinse público de vera prmiti do mieda menta as itpesdas erpases polrar o quequencia des a vinfoumaçõese contriobul praopoecimenti corómio e paras eraçã dempen"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "etodos e ques prpnte deestada mcrato da reinoefi derm pa no dacpo demiêncianão efunçã do seonsidese partidaisa derlítico mas enteulnção de quilo que o res pei coas bmmas a quas pras codo deagei"
+          }
+        ]
+      },
+      "epoch_seconds": 48.61665712500053,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    },
+    {
+      "epoch": 3,
+      "stage": "pure_ctc",
+      "train_objective": 1.7515701493397975,
+      "train_ctc_loss": 1.7515701493397975,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.9273523636912853,
+        "cer": 0.47131074283087765,
+        "word_errors": 6140,
+        "reference_words": 6621,
+        "character_errors": 18457,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 2.0031656917772795,
+        "blank_frame_ratio": 0.3333425636197491,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.32214104956599243,
+        "mean_blank_logit_margin": -0.6185142828546518,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "nos siuito oles a lvár pro pan pacopuação eral e ledramáticanto de inos e uins foros velioscandao ondatizas curese osóvis"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": " sa puesidente seueras esrs dputados o rcuo to portuguees fos ueficar mais pobos emndois milicino asencomesa m tiça de naol noroos de ventoe foreio que a cont da mam o deside derenimenta r i coarial potrabaradora é cuors ente imestados memnos do eropa"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "obo oça preduent e a prdidenta eeras de ste tas que cariad e alsr e lo contr contos m paresemportantos destuado é pamela"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "ostermo e o corestemiatida edo pemeridaçoranização paravo que s de tso porti o sealista ue irganão equ mai prio pados e olsara ie dataos nãotes par suo prtara popaeno do governo o queios umneinamente e conturuocuminações concretas l governo int uoa do concolombamento s compouios"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "e squincuenta sicuntames esesicuentamnestdso  e as fresa so o datadas apolitaçõe porco fundo o suerttado soer colatrnção u oçament d estas caito que viment ta lqueçal"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.9077380952380952,
+        "cer": 0.40093659942363113,
+        "word_errors": 1220,
+        "reference_words": 1344,
+        "character_errors": 3339,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 1.6200741082429886,
+        "blank_frame_ratio": 0.2706766917293233,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2673427988161842,
+        "mean_blank_logit_margin": -1.1819215881170453,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "que nuo oe poro das enos oismihõeis alu cunte ue teca momvento tarno fecente na poução portuguerda ihamais olinhert oreda ms o po poso seruo poso seo do sta se do suasidação est u fecta prticolrmeno s idodos sambéia cações os semprgas alaiuração as mias mo o parentaios e enma di cutors astos on eciências mendias écticas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "sepreserdente emestrament ronmento o gito de e meto oecional sesttaos à atrovação estao seltulanaolidar go fentoas funamental ostabo seras bas omosção o etaodasaigoas  incodrad oscicti o ecto"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "atmos algumos troupações relativament os plamos ra resrnais ortamento uoustal quet pastavem uoborlação nantdidencr este culnto ção prfundamente ipuotanoe e mportantoque seconcum mas e mprtanto tambéi aferir no so contuto"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "as sestesa do qcari uo p sobraritulizaçãode nformação sboserviço público devra prniti nmomiadamentads ipresas rpeias pular o que uencialdesa eifrormações e contriouir pro que ciment conómico e paré as eraçãode pre"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": " tuodos quele prspito pe stade ncráti deoreinde feinderi m coande da com demiência não nfunção do sus enterese catidáris opolítico mas encoulução da quil que  orepeito cols dormas aic puais toto da d"
+          }
+        ]
+      },
+      "epoch_seconds": 46.645015915999466,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    },
+    {
+      "epoch": 4,
+      "stage": "pure_ctc",
+      "train_objective": 1.540793084702003,
+      "train_ctc_loss": 1.540793084702003,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.9083220057393143,
+        "cer": 0.4403615842292076,
+        "word_errors": 6014,
+        "reference_words": 6621,
+        "character_errors": 17245,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 1.8865952818017258,
+        "blank_frame_ratio": 0.3501786060421455,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.3397175795190921,
+        "mean_blank_logit_margin": -0.5071553775031132,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "mossiuis poles ovaio preu pan apopação eral que lendramáticando do inoses e tinsfor os vadiscandam cuandatizas cprese isoves"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": "e presidente snhas iscirs dutados po ercu pos portueses for os ficar mais pobres e dais miviino as incomesa motíia do no nodosos de vinde fovreio que a contada mém atecida derenimente grituarealo portrabaha dor é pros inds initados mos damiropea"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "pa iossm prsdirentoe a presidenos  ceras desde taos que tariad veasar pe re contro ponto s cumparesemportantos destuado épamea"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "ostermos em co coerest ncatida de esdo pemrida oramização para vm que de tasos patio cialista pe tiga o eque mais priopado entilizara vida tras montes areso prtara propad dogoverno do que rguninamente e con fri cumidaões comncetas governo vicomado umpr o ombaimento e s ompomis"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": " asinculenta civentamnhes essiventa mneste isppnte ai vfresa pso e dapadas aplicaçõe poaprofundo ofedtado sler clatenção u orçamente de qesta as cito qe viment c quena"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.8854166666666666,
+        "cer": 0.36803554274735834,
+        "word_errors": 1190,
+        "reference_words": 1344,
+        "character_errors": 3065,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 1.4493865966796875,
+        "blank_frame_ratio": 0.2878731482170773,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2826877333584895,
+        "mean_blank_logit_margin": -1.0832344800054134,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "qe no uo des ora a enaos oismhõeis a unt ue seca mvento tano fecente a plaão prues ia ais linher foresa mes u popos se a poas se do estadso sidaseacidação eésta qu fecta prtituamentosidad s rabéiascnções os emparas aeração as imiras mara parentai os cena vipuotores stras concseciências mnadiséficas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "spresidente sem nitamento oni ent o tritri deimame ropogional si sde paos a provação nesta getura alidar a fem pas funamenta paestabo eras bais comação i centava da eiguasn incadra m ospecti etor"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "pemos a dumis rocupações relativamentensplamo  reginais valdamente oloestal que tm paesta ama a ladoração nam didemce estepulano são profundamente impurtanoe e mprtanto que secuncla mas em importande tambéaferir no seu contiudo"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "e xistens o qara o pe sbra ritlização deinformação sbo serviço público devr a prnitido nmomiadamenta as impesas erpleias peporar co pepencial desa ivformações e conribuiro pa que ciment iconómico e para a geração d mpre"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "podos aques perespaeitope uestada denocrático deveinde findiraen quando da  codeniêncianão frunção d sus inres partidaris o prolíticos mas em folnção da quil que orespeicols nrmas épicas plais podo de veod"
+          }
+        ]
+      },
+      "epoch_seconds": 46.33331896500022,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    },
+    {
+      "epoch": 5,
+      "stage": "pure_ctc",
+      "train_objective": 1.4015770541003536,
+      "train_ctc_loss": 1.4015770541003536,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.9282585712128077,
+        "cer": 0.4121192002247134,
+        "word_errors": 6146,
+        "reference_words": 6621,
+        "character_errors": 16139,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 1.819756982201024,
+        "blank_frame_ratio": 0.23091407526375543,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.22711245598308574,
+        "mean_blank_logit_margin": -1.9584736086062373,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "ma simiso pomesa o vad preou pant popaçõ eral que el endramáticaento do inosos e quemen for os vadi des cndam quanda aui a prens o oves"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": "s presidente senhoras esrs deputados os er cuo os portueses fora uficar mai pobres e doi ml ecinco asemncomesa m tícia do no magosos de vinte fovereiro que dá conta da mém tiscida derenimente g ritua re a portrabalhadoro é tre ite inestos menos domeoropeia"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "to m hossa pederente se predentesa sehras es deutaos prestaride vem o sar ere o contro conto s umparecse mportantes destuade é prame ar"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "o stemos em co aste micatida dedo prmeroida orgaização praovem que o eptso partiocialista estiga a que mais pr opade tilizar vie da tra montes para so portar prpand dogoverno do que ereguninamente em contiriu cmendações concretas governo vintclma d comp o compamento e s compomis"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "eassinquenta simetamehe esi qenta m nestp ues p quer tefa ferenc pu so e deatadas pritaçõe do porpa fundo o sere deutado sã er culatranção um orçamente de está crito que ovemente ca quensal"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.8601190476190477,
+        "cer": 0.33249279538904897,
+        "word_errors": 1156,
+        "reference_words": 1344,
+        "character_errors": 2769,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 1.3201809078454971,
+        "blank_frame_ratio": 0.18454552222139506,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.18420746558422327,
+        "mean_blank_logit_margin": -2.4427624045537923,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "que n des oa da ena s ois mi õeis a cuante e c doment e no fecento a plao portuge didavai o linher oreda  mes peposte se pe oce a d etado seda sacidação est e fecta particamento idad prmai a cenaões os emprad aoração asemidas m a parntai s ene de uotors  steoa concecincia emeadi é picas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "presedente eme etamento ne e tetetr de amet o inal ser dptados provaão e a jeutura da leidáaá g ferem pas fundamenta pastabo e a ma cma ção d entava das aguas  incoadrá espiti d ector"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "tmos al guma per ocopações relativamente alguns plamos r regonais vrdamento fuo etal que tem praestá o ém aboração que nam dide m que estes pulano são profundament importante é mportante que se concuumam mas ém mportando também a ferir no seu conteud"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "es xetenia d uad peu sobra ritlização de enformação so o serviçe público de vera prnitid nomiadamentade empreas e ropeias esporar o prptenc l desta enformações e contribuir pa qreciment económico e para a geração de mpre"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "e todos queu pe respai te pe estáada demcrático debmem de fendera em né qua de da  cum venmiência não função d sus etrese prtidáris o políticos mas em fonção d queil que é uo respeito colas normas apa s quais podos de ve pde"
+          }
+        ]
+      },
+      "epoch_seconds": 46.67204694100019,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 1
+    },
+    {
+      "epoch": 6,
+      "stage": "pure_ctc",
+      "train_objective": 1.2882720289468106,
+      "train_ctc_loss": 1.2882720289468106,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.8627095604893521,
+        "cer": 0.3998876433186078,
+        "word_errors": 5712,
+        "reference_words": 6621,
+        "character_errors": 15660,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 1.8122647624266774,
+        "blank_frame_ratio": 0.3311549857392075,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.32628136952964576,
+        "mean_blank_logit_margin": -0.9141376624655196,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "naciblite poresa levád prepanta popuaçã eral que l a bramáticante dos idosos e tens foros veleios canao cuanda quis ascrescso os óoveis"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": "presidente senhras esrs deutados o er cuo pos portugueses foraos tficar mais pobros e dois mil icim a sincomessa mtícia de nao nogosos de vinte forleio que a a conta da mam orticid derendimente r ricuareal prtrabalhadora é tpos into inestados memos duniuropeia"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "tabisaprsidente  presidante e hras des de tados prestariad ve aosara  ro catropontos m parese importantes dest uado é primelourar"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "ostemos e co cole et iativda des do pemeiroida organização parovem que o e taso partiociailista estigar ão se te mais priopade e tilizáravise datraos montos par su prtara prpa do governo o que ar jumninamente em co tru cemendações concrectas aogoverno vine colada o compo complimento euse compouios"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "sincuenta acicatamehas essi puenta mnest dese fa efrência so redetadas apritaçõe ao pa co fundo o seetado ser clatenção cou orçamente d está ascrito que oviment caqu esal"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.8154761904761905,
+        "cer": 0.3149615754082613,
+        "word_errors": 1096,
+        "reference_words": 1344,
+        "character_errors": 2623,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 1.2713940888643265,
+        "blank_frame_ratio": 0.26807116801905756,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2657250366233656,
+        "mean_blank_logit_margin": -1.5898811708369525,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "e nu r es cobre das cenda os dois mlhões ao culnte qe eca oven de não frecente plção porugrea didabais linhar opresa mes e toe pesto seru posoiociea d estadidação mést que fecta prticlamento osidade s pembeixas cene ões osemprgade oaoração as mias mo ro parentaios qena ricutores estoas conceiciênciaos mha dixéticas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "presidente eme etrametar nent pritro de eibmento o inal ese taos provação nestaljeltra da leidar gua forem paso fundamental astaboceras bais comação destentaba das segas  incuadra espeti o ectr"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "temos algumas procupações relativamente lguos planos a reonais ortamento sorestal que t estadoei a labração  nambidem que estes plei so prefundamente importante e mportante que seconclulaom mas em mportante tabé aferer do seu contiu"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "esexitêciad quadr ope sobraritilização de informação sbo seriçoe público de vera prnitiro nomeadamentades impresas erpeias espurar o petencia detas informações e contribuir prao pre cimento económico e para ageração de impre"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "todos aquelrep estado demcrático debeinde finderaei n quando da a comdeniência não função dosus entrese prtidários o políticos mas em ponção da quel queo respeitcolas ormasas puais poo d v"
+          }
+        ]
+      },
+      "epoch_seconds": 46.41782384599992,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    },
+    {
+      "epoch": 7,
+      "stage": "pure_ctc",
+      "train_objective": 1.1960019124842087,
+      "train_ctc_loss": 1.1960019124842087,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.8590847304032624,
+        "cer": 0.3776461275248334,
+        "word_errors": 5688,
+        "reference_words": 6621,
+        "character_errors": 14789,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 1.7309303082917866,
+        "blank_frame_ratio": 0.23127405643397114,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.23138543018766444,
+        "mean_blank_logit_margin": -2.2921568383289297,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "nas sir isoe poresa elevad preu pantra copação erãal que l endramáticente nos idosos e atesformos dadeiescadao quad quis ascress os ovis"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": "presidente senhoras esrs eputados os r curtos portugueses foras dificar mais pobos em dois mil e cin a sincomessa o tíca de não medosos de vinde fereio que da conta da mam odscda erendimente i rico rea portrabalhadoro é dros inde nestdos menos de i ropeia"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "tab hose presidente e presidente e hras rs deputados poestaria de vei asar s roqatro pontos em parese mportantes deste uado é pre melorar"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "o stermos e o co e st nieativda dese do panerdedas organização prove qu o de tso prtdoialista destidga ã que nis pr opads etizara via da traos motos par reso portar prpada do governo doque ers jeninamente em co ntrds comidações concrectas aogoverno vinecolado ocompl cpmprmento s s conponuisos"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "eassinquanta sicata mehes es quenta menhosteris qe te as referena pesão eseatadas apritaçõe ouporpo sundo o sredeutado s e clatanção om orçamente de est as cripo que ovemente c aquecção"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.7686011904761905,
+        "cer": 0.27581652257444766,
+        "word_errors": 1033,
+        "reference_words": 1344,
+        "character_errors": 2297,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 1.099947176873684,
+        "blank_frame_ratio": 0.18164222437281322,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.18364892992394363,
+        "mean_blank_logit_margin": -2.89009218734915,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "que n r des pore ceda os ois mies a nte e se ca co ent não fecente a plação oruguas da is d liniar oeresa es peposo se pesocia do estado  ses sida ão est q e ta prtament sidad de eaba es e os empedade d aeração asemidas umo r parentai s ena vidpu toros  soascanceciência s unda de ticas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "presidente e inistra ment e et poritodo de evo mento o inal sers depetados provaão nestalegeaturasdaleidadr g a fi e paso fndamental paestabo e as bas o ma ão o eta o da s eguas  inqcadrade spectivo etors"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "a temos algumas procupações relativamente olguns planos regeonais ordamento so estal que têm raestado em a abração na dide m que estes plans são refundamento importante é mportante que se conclulam mas é emportande também a ferier do seu contdo"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "asexsitêcia de uado o peu sobra ritilização dei foração sbo serviço público de vera pernitido nmeadamenta as mpesas eropeias es poraro o petenca desas informações e contribuir para que cimento económico e para a geração de impe"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "etodos quels te respeido pe estado democrátic deveinde fnderaelei ne quado da a com demniência não função dos sus entreses prtidarios o políticos mas e nfnção da quel que é o respeito colas normas ps quais todos de vedie"
+          }
+        ]
+      },
+      "epoch_seconds": 46.58296384000005,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    },
+    {
+      "epoch": 8,
+      "stage": "pure_ctc",
+      "train_objective": 1.1118442656260779,
+      "train_ctc_loss": 1.1118442656260779,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.8389971303428485,
+        "cer": 0.37103240468833787,
+        "word_errors": 5555,
+        "reference_words": 6621,
+        "character_errors": 14530,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 1.8426086639103136,
+        "blank_frame_ratio": 0.23224323650762882,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.23654479731968894,
+        "mean_blank_logit_margin": -2.3411475621986826,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "ma sirurite porecsas dl vado preou uantra popação s eral que elé dramáticanto mos inosos e tese foro vadeieos cadam quado auia as qresso deos óvis"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": "saqresidente senhoras e srs deputados os r cuo os portugueses foraos dificar a mais pobes em dois mil sinmo as sinco messa tíca de não nogossos de vintoe fevreiro que da conta da mam àodes cid drendmente aricuare a porabalhador é tos inte indetados memos do miuropeia"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "tor ossepresedento  t se apresidente sehras ders de tados prestariadé ve asara uer requantr pontos um paraese mportantes deste uade éaprimaorar"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "pos termos encomcro sta icativa destdo prmeiredi da organização paróovm que s de taso partidosocialista estidaraã s que maispre opado e utoi ar avie daraos montos  par so prtar prpalha da do governo do que eos umninamente em co tro comendações concrectas a governo vintcolando ocomprlo comamento sus compomitos á"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "essinquanta éascinqanta melhes e saqunta m nesteds po que te à eferença de so resatadas apolitaçõe a qpor po fundo o sere detado são er clatanção om orçamente de está a crito que oveamente calquersãal"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.734375,
+        "cer": 0.25360230547550433,
+        "word_errors": 987,
+        "reference_words": 1344,
+        "character_errors": 2112,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 1.0481349229812622,
+        "blank_frame_ratio": 0.1802277972158118,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.18723042219098518,
+        "mean_blank_logit_margin": -3.1279859268096466,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "que oumr de pobre das cenda as dois mlões al uanto qe se ca domento de no for cento na polução portues de avais dolinhr dpogresa mes to os o ser oisocil do esado s de sersciduação est que feta partculamento ds idad s prmbaisas cenções os empregaes nageração asemidas mar parntai s quena vicutoros asteoas co esciência s umne d épticas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "presidente es mnstamente arnemento o toretro desevamento do inal sers de tados à provação e ta jeatura da leida á ga foi pass fundamental pastaboe eras bas com ação o entava das aguas  inquadr ád especto e ectoro"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "a temos algumas procupações relativamente alguns planos a regenais ordamente foestal que têm qua sta em é labração que na didaem que estes puano são profundamene importanes a importanto que se conclulam mas é emportante també a ferir do su contido"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "a exstêcia de oquade o opeu sobrea retilização de infornação sbro serviçoe público de vera perenitiro no meadamente às empesas europeias desporar o petencia desas informações e contribuir para qre cimento económico e para ageração de imprego"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "etodos aquee te respaito pelo estado democrático devem defenderaei ne quano da condeniência não e founção dos seua ntrese prtidáris o políticos mas em nfunção da queil que é o respeto colas normas ae as quais todos de veic"
+          }
+        ]
+      },
+      "epoch_seconds": 46.25684491999982,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    },
+    {
+      "epoch": 9,
+      "stage": "pure_ctc",
+      "train_objective": 1.0461214266325298,
+      "train_ctc_loss": 1.0461214266325298,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.8243467754115692,
+        "cer": 0.36183958530170324,
+        "word_errors": 5458,
+        "reference_words": 6621,
+        "character_errors": 14170,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 1.6649451205604955,
+        "blank_frame_ratio": 0.2649322958491402,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.26353067649687295,
+        "mean_blank_logit_margin": -1.7665757526341404,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "ma sio riste poreza levade e priop panta popação s ral que lentramáticnto mos inosos e temine for os valdidescandam quando atis as criensa eos óveis"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": "presidente senhoras e srs deputados os r cl tos portugueses forams duficara mais pores em dois mil e ino assimncomesa m tíca do unlal meagosos de vintde frreiro que dá conta da maio o de cida derendimenta a rito a ria porabalhador em dros inte inuetados menos d niouropeia"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "t empresdento e apresidende senhras ders deptados portariad ve asar ere ro pantr pontos co parese importantes deste mando empri meourar"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "po temos e no o sta iniceatida de d do pameire dida o rganização para ov qe o de tao patidocialista estiva ã se pe ai pri opad e atilizar avidatra os nãontos par esoportar prpara da do governo do que res e ninamente em co ntro comidações concretas aogoverno vinte lando compl comprimento es compomios"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "e assinquanta ecipenta elhes e sinqenta m nhst dis que te a referena psão resatadas a pricaçõe do po pa fundo o srdtado são e a claternção com orçamente de pestá s cripo que aovemente caquearçãol"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.7202380952380952,
+        "cer": 0.2436359269932757,
+        "word_errors": 968,
+        "reference_words": 1344,
+        "character_errors": 2029,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 0.954926423728466,
+        "blank_frame_ratio": 0.20576192957641629,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.20612189608763967,
+        "mean_blank_logit_margin": -2.553445986853737,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "que n mo des ora da cenda as dois mlões a quante qe e c o eno de no por cento  a polção portugua i a a i e linher po resa me poe er po ocil d pestado cidação est que fe ta partilamene osid s prmai de cenlões os empegad na a oração as midas mo r parantar s penda vipultores as sors conceciência o mina d épicas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "presidente se ministament o nmete eretr de enomente e ional s rs deptados provação nesta legelatura daleida a fr m pass fundamenta pastabo e a d ba oma ã do tenta a a a guas  inqadar respeti etoro"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "atemos algumas procoupações relativamente lnus planos o reginais ordamento fuoestal que têm aestado em e aboração que na ebdidem que estes pelans são profundamente importante a importanto que se conclulam mas em importante também aferir do seu contiúdo"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "a exstência d quad op sobre a retilização de inforação sobrbo serviço público deverá permitido nomeadamenta as empresas eurpeias desporar o pepncia a desas informações e contribuir para ocrecimento económico de para ageração de empre"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "etodos aquee te respeidopel estado democrático deei de finderaei ã quando da condeniência não em função dos seus interese prtidários o políticos mas emnfonão da quilo que  o respeito olas normas s qais todos deve de"
+          }
+        ]
+      },
+      "epoch_seconds": 46.118225188,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    },
+    {
+      "epoch": 10,
+      "stage": "pure_ctc",
+      "train_objective": 0.9807018408814956,
+      "train_ctc_loss": 0.9807018408814956,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 226,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.8057695212203595,
+        "cer": 0.354204438088915,
+        "word_errors": 5335,
+        "reference_words": 6621,
+        "character_errors": 13871,
+        "reference_characters": 39161,
+        "utterances": 190,
+        "ctc_loss": 1.7252585498910202,
+        "blank_frame_ratio": 0.2639215794866115,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.26472094307028193,
+        "mean_blank_logit_margin": -1.9438521317957946,
+        "examples": [
+          {
+            "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+            "prediction": "mas sirusiste poresa levado e preoupana atopaçãõs ereal quele dramaticaento nos i dos e atenformos valdeio s candal quada atiasas criesas os ovis"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+            "prediction": "presidende senhoras esrs deputados os r cutros portugueses foraustificar m mais pobres em dois mil e sin as sincomes motício do nlol mogosos de vinte fereiro que da conta da meio decid derendimenta g ricoa real porabalhador en tros indes inesados mos o nie ropeia"
+          },
+          {
+            "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+            "prediction": "tre se presente a presidende sehoras ers deptados porstariade veialsari preroqcoltr pontos m parese importantes deste uande émprimeiorar"
+          },
+          {
+            "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+            "prediction": "ostermos encoco est inieativa desdo praneireida o rganização paraovam que os etaso partidsocalista estida o se to maispri o pads utilizar avizidatros mondes pa eso portar prpragada do governo do que rgjueneinamente em contr comeidaões concretas ao governo vinclado o complo umprmentosuscom conis"
+          },
+          {
+            "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+            "prediction": "ssinquantaeinqunta melhes esinquenta mnes t disfais referênaso resutadas apricações da por a sundo o sr depado so er coatanção um orçamente de está s cripo que olvemente coa alqueçãl"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.6882440476190477,
+        "cer": 0.23078770413064362,
+        "word_errors": 925,
+        "reference_words": 1344,
+        "character_errors": 1922,
+        "reference_characters": 8328,
+        "utterances": 32,
+        "ctc_loss": 0.8861716836690903,
+        "blank_frame_ratio": 0.20144420457083304,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.20441504837475732,
+        "mean_blank_logit_margin": -2.730089321518427,
+        "examples": [
+          {
+            "reference": "que o número de pobres ascende a dois milhões calculando se que cerca de dezanove por cento da população portuguesa viva abaixo do limiar de pobreza mesmo depois de receber apoio social do estado situação que afecta particularmente os idosos com baixas pensões os desempregados de longa duração as famílias monoparentais os pequenos agricultores as pessoas com deficiência e as minorias étnicas",
+            "prediction": "que n r orsporas as cea as ois mlões ao quante e se a o e de no fercente a plação prtugues ais s linir resa mes m pepoese posocia d esado iduação es qu feta partclmene sisds s so meia cenções os empregads a oração asmidas m r parantai os sena vriputores as sos co esinia una d pnicas"
+          },
+          {
+            "reference": "presidente sr ministro do ambiente ordenamento do território e do desenvolvimento regional srs deputados a aprovação nesta legislatura da lei da água foi um passo fundamental para estabelecer as bases para uma gestão sustentável das águas e enquadrar o respectivo sector",
+            "prediction": "presidente e ministr er r i er etoro de de dame te e inal s r s detados provação nesa egcatura da leida a fri m passo fundamental pa estabe s as com ação s enta as aguas incadrad u respecti se tors"
+          },
+          {
+            "reference": "temos algumas preocupações relativamente a alguns planos regionais de ordenamento florestal que têm estado em elaboração na medida em que estes planos são extremamente importantes é importante que se concluam mas também importa aferir do seu conteúdo",
+            "prediction": "temos algumas procupações relativamente alguns planos regionais ordamento florestal que têm rastado ém laboração na mbidae que estespulans são profundamente imprtantes é importante que se concluam mas é importante também aferir do seu contd"
+          },
+          {
+            "reference": "a existência de um quadro europeu sobre a reutilização da informação sobre o serviço público deverá permitir nomeadamente às empresas europeias explorar o potencial dessas informações e contribuir para o crescimento económico e a geração de emprego",
+            "prediction": "a xitêcia de uade ropeu sobre ritilização da inforação sobre serviçs público deverá peremitir nomeadamentea as impresas uropeias esplorar o peptência l desas informações e contribuir para crescimente económico e pa a gegração de impreg"
+          },
+          {
+            "reference": "e todos aqueles que têm respeito pelo estado democrático devem defendê la não quando há conveniência não em função dos seus interesses partidários ou políticos mas em função daquilo que é o respeito pelas normas às quais todos devem obediência",
+            "prediction": "etodos aqueuls te respeido pelo estado democrático devem defender a lei no quando da a convniência não e nfunção dos seus entrese prtidários o políticos mas em função daquil queé o respeito celas normasates quais todos de eve êi"
+          }
+        ]
+      },
+      "epoch_seconds": 46.45930111599955,
+      "learning_rate": 0.0007,
+      "next_learning_rate": 0.0007,
+      "no_improve_epochs": 0
+    }
+  ]
+}

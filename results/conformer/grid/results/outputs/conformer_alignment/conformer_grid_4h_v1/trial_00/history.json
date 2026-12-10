@@ -1,0 +1,502 @@
+{
+  "evaluations": [
+    {
+      "epoch": 1,
+      "stage": "mixed",
+      "train_objective": 4.674468321947274,
+      "train_ctc_loss": 2.9873660125396326,
+      "aux_ce": 2.2232419656761944,
+      "mean_aux_weight": 0.7505518763796917,
+      "optimizer_steps": 111,
+      "amp_skips": 3,
+      "dev": {
+        "wer": 1.0,
+        "cer": 1.0,
+        "word_errors": 32533,
+        "reference_words": 32533,
+        "character_errors": 193515,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 2.913837346815525,
+        "blank_frame_ratio": 1.0,
+        "empty_prediction_ratio": 1.0,
+        "mean_blank_probability": 0.4117056016928725,
+        "mean_blank_logit_margin": 1.3480150377456845,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": ""
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": ""
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": ""
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": ""
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": ""
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 1.0,
+        "cer": 1.0,
+        "word_errors": 1253,
+        "reference_words": 1253,
+        "character_errors": 7661,
+        "reference_characters": 7661,
+        "utterances": 32,
+        "ctc_loss": 2.8456308245658875,
+        "blank_frame_ratio": 1.0,
+        "empty_prediction_ratio": 1.0,
+        "mean_blank_probability": 0.4128276330590018,
+        "mean_blank_logit_margin": 1.3550890924391017,
+        "examples": [
+          {
+            "reference": "ministro não se pode acenar com solidariedade ao país que é e será reconhecidamente o mais prejudicado com o alargamento",
+            "prediction": ""
+          },
+          {
+            "reference": "mas é contrabando colocar essa discussão no meio do rigor do ajustamento orçamental para trinta e um de dezembro de dois mil e cinco não é sério sr primeiro ministro porque não permite a discussão profunda sobre essa matéria le",
+            "prediction": ""
+          },
+          {
+            "reference": "e o que mais espanta é que esta proposta seja anunciada como uma aposta decisiva e central no combate à evasão e fraude fiscais para utilizar a expressão do sr secretário de estado",
+            "prediction": ""
+          },
+          {
+            "reference": "em que milhões de euros serão gastos todos os anos na compra de créditos de emissões onerando a economia e os consumidores portugueses milhões esses que deixarão por sua vez de ser investidos em portugal na modernização do nosso tecido produtivo a fim de o tornar mais competitivo e ambientalmente mais sustentável",
+            "prediction": ""
+          },
+          {
+            "reference": "diminuir as carreiras e pedir mais dinheiro de compensação é uma lógica errada porque têm é que desenvolver estratégias para ganhar mais passageiros essa é a sua forma de criar rentabilidade porém o que se tem verificado é exactamente o inverso",
+            "prediction": ""
+          }
+        ]
+      },
+      "epoch_seconds": 189.80176126900005
+    },
+    {
+      "epoch": 2,
+      "stage": "mixed",
+      "train_objective": 3.22561393960457,
+      "train_ctc_loss": 2.6677852139073845,
+      "aux_ce": 2.3298284177738138,
+      "mean_aux_weight": 0.249448123620309,
+      "optimizer_steps": 114,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.9803891433313866,
+        "cer": 0.706420690902514,
+        "word_errors": 31895,
+        "reference_words": 32533,
+        "character_errors": 136703,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 2.535793736721084,
+        "blank_frame_ratio": 0.6869920731470217,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.4684421847137989,
+        "mean_blank_logit_margin": 0.9828206863635672,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "s seonda e tita s perna ieidoa da codataçao poitaes potepoisi o s ioi ço de ces eaa ta icios se poas po maotaoae corenteitas deime no ta ta teinti na dia pas ie teciç"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": " so missção do terndocostopammn di podaes dida dase mao ittereita ot o a o ceicoas oç  te stess pomtsstai co tr"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "maesto rs mntaas ae mai co ntetco setis coceo pumo d ro entvoe o uesçao ta ca conatuoento citçã d"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "ms tur oi s tor dos suo menta osasosnte stuomentei tiaçãas ta mdainos tementapoda contida de taica i dei temo m vivaace isção desica etecor coaa pu o pecei"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": " tttãde taodiccocstes io ta to o i"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.9680766161213089,
+        "cer": 0.6868555018927033,
+        "word_errors": 1213,
+        "reference_words": 1253,
+        "character_errors": 5262,
+        "reference_characters": 7661,
+        "utterances": 32,
+        "ctc_loss": 2.3828464448451996,
+        "blank_frame_ratio": 0.6497485493230174,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.440019675278802,
+        "mean_blank_logit_margin": 0.8106283060217734,
+        "examples": [
+          {
+            "reference": "ministro não se pode acenar com solidariedade ao país que é e será reconhecidamente o mais prejudicado com o alargamento",
+            "prediction": "ems oos po aspmco soidaidaopsisrn co nscidammpo sitc o"
+          },
+          {
+            "reference": "mas é contrabando colocar essa discussão no meio do rigor do ajustamento orçamental para trinta e um de dezembro de dois mil e cinco não é sério sr primeiro ministro porque não permite a discussão profunda sobre essa matéria le",
+            "prediction": "tomtattotase sdo idoa os tameita çaintapa teintarn s o dasvim iose pepo tem dais  co cida sapasmesi"
+          },
+          {
+            "reference": "e o que mais espanta é que esta proposta seja anunciada como uma aposta decisiva e central no combate à evasão e fraude fiscais para utilizar a expressão do sr secretário de estado",
+            "prediction": "s tt ste do pas cas mosiuo monms tetoist tav tcrsa teiso ceste tasta"
+          },
+          {
+            "reference": "em que milhões de euros serão gastos todos os anos na compra de créditos de emissões onerando a economia e os consumidores portugueses milhões esses que deixarão por sua vez de ser investidos em portugal na modernização do nosso tecido produtivo a fim de o tornar mais competitivo e ambientalmente mais sustentável",
+            "prediction": "e to is io e srs s pos totsda pao tattete i iscsita mi is pa tias ops se deceo e pos sti ce po tu ada mo e miçao doipotia i te da ms potiti ie de ta me masteta"
+          },
+          {
+            "reference": "diminuir as carreiras e pedir mais dinheiro de compensação é uma lógica errada porque têm é que desenvolver estratégias para ganhar mais passageiros essa é a sua forma de criar rentabilidade porém o que se tem verificado é exactamente o inverso",
+            "prediction": "s e paims tin poiçmitop os cente s pssoçdate e daite de tmivida medt men tom"
+          }
+        ]
+      },
+      "epoch_seconds": 45.773584261999986
+    },
+    {
+      "epoch": 3,
+      "stage": "pure_ctc",
+      "train_objective": 2.2144874885743935,
+      "train_ctc_loss": 2.2144874885743935,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 114,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 1.0265269111363846,
+        "cer": 0.5732733896597163,
+        "word_errors": 33396,
+        "reference_words": 32533,
+        "character_errors": 110937,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 2.377766742358018,
+        "blank_frame_ratio": 0.4153293226901306,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.3459797223345446,
+        "mean_blank_logit_margin": -0.1473648483303798,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "es trasenda erntida s parenceridla a oda ação poblica e nis coce oi e sivodo eone o oreginti oço de ernsasea a trasetari o fe poas tpubacotra ae corentera as deliet eb mantio cora tar teintena meina oa e decição"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "erment  sobmeineaeasa destação do trmãol cots otopam pemmente co mdamentes de ieidada dasamadar colrica e ntermentao n ote o a or essomento ea s monisaçã m deri de stemnas e s poumentes de esta i control"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas cesta o r omumnta masta maem co noetcea no e ti cosaerada o porenmo d overno o sentivo de olu resa a bar e ono ator de ede cirari na e eção do vrno"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "mas tormnen oai mastormede aa e açol la o menda oe asollra o mes nten nestomenteiteração nas tao ba mos tementa poo a contida de barmi ee pol a povi no mnide termemo nor medl a evição do ica e pent e cpoma a poramen a poveção do peseagdei"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": " ção e etermente mo restação de tarbae oma orsda e olida e nacie comvid onfeinl ontfena pa e n e eins tueiuta por o no o dess das"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 1.0047885075818037,
+        "cer": 0.5247356741939695,
+        "word_errors": 1259,
+        "reference_words": 1253,
+        "character_errors": 4020,
+        "reference_characters": 7661,
+        "utterances": 32,
+        "ctc_loss": 2.046830102801323,
+        "blank_frame_ratio": 0.3813539651837524,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.3220828394640806,
+        "mean_blank_logit_margin": -0.3524176022439215,
+        "examples": [
+          {
+            "reference": "ministro não se pode acenar com solidariedade ao país que é e será reconhecidamente o mais prejudicado com o alargamento",
+            "prediction": "eamest nos po dao ma co soulidaedada po peisteisar prre conecidament o ma po selica polagenmt"
+          },
+          {
+            "reference": "mas é contrabando colocar essa discussão no meio do rigor do ajustamento orçamental para trinta e um de dezembro de dois mil e cinco não é sério sr primeiro ministro porque não permite a discussão profunda sobre essa matéria le",
+            "prediction": "na contabento porta sa e tuçã omi do origor doros es tamento açaemeinta pa teinta o dos edo da lici o m me serio sa rmanie po teno daramitos ta a des tesã co r feidasab asemate  masies"
+          },
+          {
+            "reference": "e o que mais espanta é que esta proposta seja anunciada como uma aposta decisiva e central no combate à evasão e fraude fiscais para utilizar a expressão do sr secretário de estado",
+            "prediction": "e umes panta e qtés m eesta por ptos fasae  osiea o boma as ta do ciiva e sentr mo podate pa e vosã efrados da teria espeçã o ses te taseta"
+          },
+          {
+            "reference": "em que milhões de euros serão gastos todos os anos na compra de créditos de emissões onerando a economia e os consumidores portugueses milhões esses que deixarão por sua vez de ser investidos em portugal na modernização do nosso tecido produtivo a fim de o tornar mais competitivo e ambientalmente mais sustentável",
+            "prediction": "e pomei deio re sr da es po totnos  na popr peride i içõis o medo i pa mi eios anti das o tus e eves e deigerao de toaves e eisti e portoba na modermieção do a ieprti a imite bar mas o titi ie de tao me a esdetara pori"
+          },
+          {
+            "reference": "diminuir as carreiras e pedir mais dinheiro de compensação é uma lógica errada porque têm é que desenvolver estratégias para ganhar mais passageiros essa é a sua forma de criar rentabilidade porém o que se tem verificado é exactamente o inverso",
+            "prediction": "de stearve perimas ti mente copreação a mo itevrda potopaa qa de vo ves prtess a vamdaa ms s poazs a  te a sosorda te na e taoblida e teo pe aom ifidao me  mata mentomives"
+          }
+        ]
+      },
+      "epoch_seconds": 47.20288567600005
+    },
+    {
+      "epoch": 4,
+      "stage": "pure_ctc",
+      "train_objective": 1.9827419829263562,
+      "train_ctc_loss": 1.9827419829263562,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 114,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.9757169643131589,
+        "cer": 0.5400459912668268,
+        "word_errors": 31743,
+        "reference_words": 32533,
+        "character_errors": 104507,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 2.2584044864175143,
+        "blank_frame_ratio": 0.37756706162058873,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.3311737398966408,
+        "mean_blank_logit_margin": -0.36115186361361956,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "staseonda etiataras parenseridoa a coda ação poblica e nises cocrnuri e sicodos molise o oregin não dr ferns aesera retrasitri o fepoas pouga cocra la orentri as de rirrto e  baamanto co ra parate itirodas eridalve os e decição"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "feraamen so r neassaçsa desfação do trnaol conpas co totaim emente caomamentes rorlidada da esamarara coolica e ntermenta om contino aprfcsçsomento a a s molezaçã rmo deriatde stemnas e s promentos estáli contro"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "nas qestao cor eobumenta mastamé im comnuofcea no etie consarado no prenmo d poverno o sentivo de oluogisza do rbaro confatora deridecirnia nao e ceção do veno"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "nas turnan oasi mastarnndo aa a es açãolabgao quo neanta losaçsololral o mes nte i oestomenteteração nastam ba mistementa poo a contidad de carnia é apoo a desris no nu de erveramo oa r momiveaola qpevição do erica e fe peo é pcora porvalmen a prveção do prseci"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "ão e etermente naorestação de tarbaio oma osra eouralidado e racia comti onqfenal confena pa ane cis que eutadn pr odo oldiss raes"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.9401436552274541,
+        "cer": 0.4676935125962668,
+        "word_errors": 1178,
+        "reference_words": 1253,
+        "character_errors": 3583,
+        "reference_characters": 7661,
+        "utterances": 32,
+        "ctc_loss": 1.843209981918335,
+        "blank_frame_ratio": 0.34050290135396516,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2991527529334653,
+        "mean_blank_logit_margin": -0.6416382502956132,
+        "examples": [
+          {
+            "reference": "ministro não se pode acenar com solidariedade ao país que é e será reconhecidamente o mais prejudicado com o alargamento",
+            "prediction": "emries no se povdascoma consolidaridada co paste isara pre conescidament o mas porsolicad polargamna"
+          },
+          {
+            "reference": "mas é contrabando colocar essa discussão no meio do rigor do ajustamento orçamental para trinta e um de dezembro de dois mil e cinco não é sério sr primeiro ministro porque não permite a discussão profunda sobre essa matéria le",
+            "prediction": "a contabendo corotarssa despusã o mi do origorr goros s tamento aeçamentard pra tentaro des endo das lici o a ro e serio se prmenio poqueno armoitoe a des pesão cor feoida sabraa macea a dasrias"
+          },
+          {
+            "reference": "e o que mais espanta é que esta proposta seja anunciada como uma aposta decisiva e central no combate à evasão e fraude fiscais para utilizar a expressão do sr secretário de estado",
+            "prediction": "epomas panta a qus o esta prpos fasaij ouncirea qo ma ma pastardocisva eserntra no pordate pa e vasaão e frade ss paratiriza aspeção os ses de pesta"
+          },
+          {
+            "reference": "em que milhões de euros serão gastos todos os anos na compra de créditos de emissões onerando a economia e os consumidores portugueses milhões esses que deixarão por sua vez de ser investidos em portugal na modernização do nosso tecido produtivo a fim de o tornar mais competitivo e ambientalmente mais sustentável",
+            "prediction": "a pu ers eior resraondads es poso doefenos  na popraepcer e i içõis o merndo a paromi garios anti a otus a eves e desserao de fuaves eser is i e prtoral na do ermliação do ar ieprti a i iternar ma s contitio ue enta me o as sentaa cori"
+          },
+          {
+            "reference": "diminuir as carreiras e pedir mais dinheiro de compensação é uma lógica errada porque têm é que desenvolver estratégias para ganhar mais passageiros essa é a sua forma de criar rentabilidade porém o que se tem verificado é exactamente o inverso",
+            "prediction": "deias pars e perimais ti marnde conpeação a o momos iciarda poquepaqpe esemvovras pretiris par vaniar omais posajos é fiasofora etiadr entablidad e teo de earsvifidado maisdata mentorives"
+          }
+        ]
+      },
+      "epoch_seconds": 47.42490239899996
+    },
+    {
+      "epoch": 5,
+      "stage": "pure_ctc",
+      "train_objective": 1.8102470195240912,
+      "train_ctc_loss": 1.8102470195240912,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 114,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.974671871638029,
+        "cer": 0.5338707593726585,
+        "word_errors": 31709,
+        "reference_words": 32533,
+        "character_errors": 103312,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 2.212997391707915,
+        "blank_frame_ratio": 0.4124852100588265,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.3627193812762538,
+        "mean_blank_logit_margin": -0.2915363210875308,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "estaseda detiada as parinciaridoa dalação pública e ies culcelri e sico dos ilicer rgine nção dr sernis a e al trasitóri os defe pas purugadr cuotra orinteritas de lierto e r manto co ra ler titir das meidave agia pecição"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "fermensbe asasa desfação do trnaldconpeas u  totólim camentei parmamente ridade da asameadare polica e ntermentaão m contino aprfeiça menteo a asimulzaçãr eridestemas e istrumentes estão e contr"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas festado coura e lamentar masta mém campurtciesar o  eti v cncaeradea de prem do poverno o centivo de aluliza do rabar o cons artra deci na e tenção  dogveno"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "nasternan dasi mastarnande aa deslaço labgra qte neanda ls açsa lulral ao des n tet iestrmentideiração  nastam ba mistementa porio a contidade varni é al a dsri no in u de irveir moior mlial a peição do iricadt e peo e pra e prvallment aprvição do prsercer"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "ção e etirment na restação de trbaio ma dorcer e ldlidad  e aciar comdid onfinal fonfena  nesis que ut do pro dção lisee ae"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.9329608938547486,
+        "cer": 0.44145672888656834,
+        "word_errors": 1169,
+        "reference_words": 1253,
+        "character_errors": 3382,
+        "reference_characters": 7661,
+        "utterances": 32,
+        "ctc_loss": 1.7126201838254929,
+        "blank_frame_ratio": 0.36363636363636365,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.32326413624983,
+        "mean_blank_logit_margin": -0.6552539437329055,
+        "examples": [
+          {
+            "reference": "ministro não se pode acenar com solidariedade ao país que é e será reconhecidamente o mais prejudicado com o alargamento",
+            "prediction": "mresnose podas e mar consulidaredade apester prerecuncidamente o mass posjolicado do laramat"
+          },
+          {
+            "reference": "mas é contrabando colocar essa discussão no meio do rigor do ajustamento orçamental para trinta e um de dezembro de dois mil e cinco não é sério sr primeiro ministro porque não permite a discussão profunda sobre essa matéria le",
+            "prediction": "as contabento cortaressa de puçsão mi do roriborr dors s tamenta açamentard pre teienter e desendo das dici a ro e seris s prbeiniote  orque ão daraite ea des pse prf da sabraamate a dasris"
+          },
+          {
+            "reference": "e o que mais espanta é que esta proposta seja anunciada como uma aposta decisiva e central no combate à evasão e fraude fiscais para utilizar a expressão do sr secretário de estado",
+            "prediction": "cmaes ante aqesta proptos fa aijãa ncirde co ma mar pasta decisva ecerntra n cormdate pa evasã  e fadesces daratiriza aspução  do ceras du tais etado"
+          },
+          {
+            "reference": "em que milhões de euros serão gastos todos os anos na compra de créditos de emissões onerando a economia e os consumidores portugueses milhões esses que deixarão por sua vez de ser investidos em portugal na modernização do nosso tecido produtivo a fim de o tornar mais competitivo e ambientalmente mais sustentável",
+            "prediction": "e pe esdeieo resrão dads des pes doresaenos  da pampa depter de diniçõeies ao derendo paro miaios mantias otugiras e a ves e desserão do uaves eser isti e prtral na doserniaçã do are i prti a ite nar mas co titio e deitad me c as e entara pare"
+          },
+          {
+            "reference": "diminuir as carreiras e pedir mais dinheiro de compensação é uma lógica errada porque têm é que desenvolver estratégias para ganhar mais passageiros essa é a sua forma de criar rentabilidade porém o que se tem verificado é exactamente o inverso",
+            "prediction": "derscara e peri mais di mero de conpcesação e maogice rda prqueta e edesemvolvias tratias par renar ais pasajes e se s õor a etiar entablida e te de es ifitad de sata mento ives"
+          }
+        ]
+      },
+      "epoch_seconds": 47.08240586399995
+    },
+    {
+      "epoch": 6,
+      "stage": "pure_ctc",
+      "train_objective": 1.6762028517702077,
+      "train_ctc_loss": 1.6762028517702077,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 114,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.9588417914117973,
+        "cer": 0.5061829832312741,
+        "word_errors": 31194,
+        "reference_words": 32533,
+        "character_errors": 97954,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 2.197035293702024,
+        "blank_frame_ratio": 0.3310252692741402,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.30917278777510643,
+        "mean_blank_logit_margin": -0.8598309349974929,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "estaseo da detiade as parine serivoa da adação pública e nies s culcea ou i e sicodos molicseite m orgind nasão drsterng s asaetras a uóri pos fac poas prlugade coqcra u qureteritas da lirerito e a boal mantio co ra lrat itie das minalve asgia decisãol"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "fe nalmen sobe neassaça desfação do trnald ontas o teopóli m ue hamente ca mamente deridade da asamadara cública e termentar om contino aprfessãomento a es molizaçãromleriadestemas e s promentes destál contrl"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas cestad co re eulumnta masta mé m cu qureciezar nojeci conseradde no premod poverno o sentivo de alulviza do trabar o confatora deide cirlnia nao  enteção do gveno"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "mas tor nan oasi masturonado aa esulação labgral qtu nanda lsdação laberal ao bes e te istrment teração nastam ba imistementa porio a contidadede canmia éa pol a dosris no enúu de ue iver mo oir mido l a pevição dos ilica c o pel é pcrva é prvalalment apovição do prescgar"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "são e fatirmente mn restação de trabaio  cou ma poseira e lbide e racia combdida confeinal fonfena p nonesias que uado prodo oldisee ras"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.9018355945730248,
+        "cer": 0.40138363137971544,
+        "word_errors": 1130,
+        "reference_words": 1253,
+        "character_errors": 3075,
+        "reference_characters": 7661,
+        "utterances": 32,
+        "ctc_loss": 1.5690677762031555,
+        "blank_frame_ratio": 0.29941972920696325,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.28188392358776215,
+        "mean_blank_logit_margin": -1.1560436870051076,
+        "examples": [
+          {
+            "reference": "ministro não se pode acenar com solidariedade ao país que é e será reconhecidamente o mais prejudicado com o alargamento",
+            "prediction": "emries nose podas ma consublidaridada apasque ier precundecidamente o mas posjulicade co largema"
+          },
+          {
+            "reference": "mas é contrabando colocar essa discussão no meio do rigor do ajustamento orçamental para trinta e um de dezembro de dois mil e cinco não é sério sr primeiro ministro porque não permite a discussão profunda sobre essa matéria le",
+            "prediction": "mas contrabando corcarssa desquesão mo mei do oeriguro dorsjstamentoaeçamentade pra teimnta o des e bo das lici maeaome sserios prebeniste puoque ao paramite a destsão porfi dasabraçamaca l  nasóias"
+          },
+          {
+            "reference": "e o que mais espanta é que esta proposta seja anunciada como uma aposta decisiva e central no combate à evasão e fraude fiscais para utilizar a expressão do sr secretário de estado",
+            "prediction": "e qumaes panta a que  esta propostaçaija muncida cu ma maposta ducisva e cerntra nuo cormbate pa e vesão q e fados es paratiriza astução dos ses de pas tado"
+          },
+          {
+            "reference": "em que milhões de euros serão gastos todos os anos na compra de créditos de emissões onerando a economia e os consumidores portugueses milhões esses que deixarão por sua vez de ser investidos em portugal na modernização do nosso tecido produtivo a fim de o tornar mais competitivo e ambientalmente mais sustentável",
+            "prediction": "é que iis de o resraldastes podoesenos na cmpade cerios diniõeis o merado ae quar miaias patidas portugues e a ives e deiserao de suaves seristi e prtugal na dosemiação do a e preti a inite mar mais contitio e mentademe e mas sentada oi"
+          },
+          {
+            "reference": "diminuir as carreiras e pedir mais dinheiro de compensação é uma lógica errada porque têm é que desenvolver estratégias para ganhar mais passageiros essa é a sua forma de criar rentabilidade porém o que se tem verificado é exactamente o inverso",
+            "prediction": "demiras prreiras e perimais di meriro de conpesação e maolójicearada prque ta que esem volvestratrgias pa granhar omais pa sajeios éstesuaforma eteiad ventablidad e queu de tai vifical bei e datemente ives"
+          }
+        ]
+      },
+      "epoch_seconds": 47.32103839800004
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+trial,mixed_encoder_lr,dropout,best_epoch,dev_wer,dev_cer,dev_ctc,elapsed_seconds,updates,peak_gpu_mib
+0,3e-05,0.1,5,0.31939876433160175,0.1692530294809188,1.1216860036690801,13526.043686342999,8155,1938.33984375

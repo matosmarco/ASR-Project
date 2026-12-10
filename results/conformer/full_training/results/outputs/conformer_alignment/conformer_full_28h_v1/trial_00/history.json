@@ -1,0 +1,834 @@
+{
+  "evaluations": [
+    {
+      "epoch": 1,
+      "stage": "mixed",
+      "train_objective": 4.033507254669619,
+      "train_ctc_loss": 2.275637989053182,
+      "aux_ce": 2.36639624864973,
+      "mean_aux_weight": 0.7501178689297501,
+      "optimizer_steps": 792,
+      "amp_skips": 4,
+      "dev": {
+        "wer": 0.9440568038606953,
+        "cer": 0.5160013435650983,
+        "word_errors": 30713,
+        "reference_words": 32533,
+        "character_errors": 99854,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.9395982776113279,
+        "blank_frame_ratio": 0.5480888340804684,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.4034002963635532,
+        "mean_blank_logit_margin": 0.36633264053510284,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "steenda deretiat a parênciarigur a podatação públicae nsecocio dos mi icerrg o pofee cia eraitórios fapos pgad  ca  quentretas leioegramentiocomcai te ntodas milinalonia pcição"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "alensobnasaa defação do trnal contasototal queamene parmaentes edeiidade sabear públicamqermentar m m contino a profeiçamento  rimalizaçemria deestemas strmente stão cont"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "nas questadporlamenarmastamém com cetzaroecti o conirado porgamo do overnoocentivode valoliza o terbaho comnfatoradiaão nteçãodoeno"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "natrnandos iastirnadidelaçã abralnandalos asa abral obeseteinstrmente entegração nas também istemnt a poà comntidade e comia apado redurino  vie bohóia mviãoéapovição de ilicade ro peéprvaé prvalmento a poviçãodo que"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "qãofatrente  naeaçãode trbalhéma oera e ladalidade e cide comaiconfinalonionanão is que utao prgondo al iri d"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.928341384863124,
+        "cer": 0.44332985930171964,
+        "word_errors": 1153,
+        "reference_words": 1242,
+        "character_errors": 3403,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 1.644518032670021,
+        "blank_frame_ratio": 0.47739981360671013,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.3606261587839165,
+        "mean_blank_logit_margin": 0.1543027436966554,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": " arespeo odmos asimitostamos da corcomca minde pralguma ftviimalezaçãomas ão cégoradorgado untariado que commeiscentes a nos esóriaanté ceis ema da iaad pestado de foe entar nasp"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": "prigade seiaras egs dedos s er o rsesqe ão promisquecidasvar aqu omar asm em portâcia terinanun das tóriad otugualgaefição da ãosa praprientidade eacionalege no prtoca à nosa vimação olítica de pomtican conteista nidade enternacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "ssas salidadesdsque tantcapovistas bancadas da diretaas que é cialar que sqeopoções a brgidas ecadamidade esadem avoa vea participaçãoqueportanteda defeza de mehos coniõeocento su dimos osspitaisque cerva"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "ese coneisabvdação pogverno dese rlatronesta camaaquatr de mao dos mileeidomquatroviade pos da ata idae"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "oes patraciniado gaocioe aestaas devidasau a povênce so ptadoas praboaa dem contees jclizad oistema de eiação bobralstema demdaçãoealmamdição faiiacempradiritrage aravcoi"
+          }
+        ]
+      },
+      "epoch_seconds": 687.086652639
+    },
+    {
+      "epoch": 2,
+      "stage": "mixed",
+      "train_objective": 2.1398988520033084,
+      "train_ctc_loss": 1.447168253192395,
+      "aux_ce": 2.9291779637880038,
+      "mean_aux_weight": 0.24996068565405066,
+      "optimizer_steps": 796,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.8590047029170381,
+        "cer": 0.3884298374802987,
+        "word_errors": 27946,
+        "reference_words": 32533,
+        "character_errors": 75167,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.701993363628326,
+        "blank_frame_ratio": 0.30772243238288866,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.3058384916493807,
+        "mean_blank_logit_margin": -0.6918153590633029,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "esta senda de redida transparen e igura contrtaçã pública e n seu coucreti sim o dois mio serte o regim o são pre ser sencial e t racitório mas ue fi consprouga o que co a crenque tas ioio e agoramentido com ta oleite ente da mil nove on e a ciciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "finalmente  sobren as sas sa disfação do trinal contas ol tutalemcenhamente pamamentes pedididade da asembeda rere pública eminqceramentar amum contino a profeinçamento recionalização lhoria deistemas instrmentes degestão e contr"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas questado poras gulamentad mas também comnctetizar m ovectivo consaiorado no prgama do governo o sentido de valolizar do trabalho confactora deciddna não é intenção do gverno"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "maestorernando s mastrnandeo a aegslação agral tonanda lesaçsa abgral ao mesmo temo instrimente integração mas também instamente a poio à contidad de conmia quem a odo redusárisa no umnda m vivem milhoia minão é aposição do gindicadc se peo éprva é prvaralmente a povição do ps"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "quesão e fenteramente uma restação de trablho é u uma oceira e ladailidade e dce d cometida confinó fent enóe não ecis que eu tar o prgondo aldisrias ds"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.8236714975845411,
+        "cer": 0.29247003647733194,
+        "word_errors": 1023,
+        "reference_words": 1242,
+        "character_errors": 2245,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 1.1875784993171692,
+        "blank_frame_ratio": 0.23547685616651134,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.24854650198209727,
+        "mean_blank_logit_margin": -1.2013854156854398,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": "ssa respeto o domos a ci staes da corcomncaminho pralguma f provicionalização mas nuincueigura do rgelado luntariado que co mais ses sentes aone gistória man têm as seis àacema da sulieredade que estar a d fomem empar ao nes pís"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": "rliads sda s s teutados s ers d tera  rasões ce são pr d mais conhescidas o var am que h mar a sumis mprotncia de trminante ao lom da stório deportgal sej e adifição da ão sa própident d enacinal sejar no putouca a nãosa vimação olítica d olomática e contexsta conidade entrncinal"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "essas unidades de saúd que tanto s sóoca ploe vistas ben cadas da direita nas que é sencil paraqueas peotulações abrengirdas perocad alidad de saúade pem h ula vos a tívei ma participação importante na difea de nhores condições  os sentos suú dis ospitais que ascerv"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste condtis avinação o govern desse relatório nestacâma aquatro d maio dois mil eceis dois nees e quatrvias de pois da data exgida orlei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "ossej o patraciniída d gadocioa e a estacsas devides à ssau a poder sem su cutadas pelo stado também comn sejeultilizado em sistema de idiação abgral no sistema de indiação ena ma idiação famiria am insentra d rvitragem para resover confis"
+          }
+        ]
+      },
+      "epoch_seconds": 178.30692288800003
+    },
+    {
+      "epoch": 3,
+      "stage": "pure_ctc",
+      "train_objective": 1.1338800939021574,
+      "train_ctc_loss": 1.1338800939021574,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 796,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.8036455291550119,
+        "cer": 0.346360747228897,
+        "word_errors": 26145,
+        "reference_words": 32533,
+        "character_errors": 67026,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.602325254172951,
+        "blank_frame_ratio": 0.24390765521800234,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.25229806755029854,
+        "mean_blank_logit_margin": -1.4377585433581164,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "esta senda deretida rnspare se igur contatação pública e nsseu secorocrecto le sinco dois mi e seite o regime so rer s socion trasitório ea ue fi pos proga o e li erent t ia o ito e a gora mantido co o li trente da minlv o e eciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "finalmento sobre ain as ssa deisfação o tergnal contas poloutotalem epenhamente e prmamente peregiridade da sebli a re pública em ntermentaramum condetino a prfeiçamento a rescionalizaçe mlhoria de stemas instrumentos de gestáve contro"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "ma questada poros lamentad mas tamém concuetizar ojectivo consagrada no progama do governo no sentido de valrizar no trbalhos con factor de decid a rania não é intenção  do governo"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "mastornando as ma e tornando a egislaço aberal tornand a lesva saberal o mesmo tem  instruente integração mas també instrmento apoi à concetidade de comia quem podos resdues áriça no nunde e eve milhores mito a é a posição do sindica o europeuos é prva é provavalmento a povsisção do qup"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "quesão efeictermente uma pestação de trabalho é uma gorceira eiladanlidade devcer e comadida confinal onto inólia  nã esi ueirota o pr on o diçseras eaes"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.6940418679549114,
+        "cer": 0.23840541948931734,
+        "word_errors": 862,
+        "reference_words": 1242,
+        "character_errors": 1830,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 0.9657828509807587,
+        "blank_frame_ratio": 0.1924510717614166,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.20689463696890123,
+        "mean_blank_logit_margin": -2.0374247825601226,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": "a essa respeito podamos a sui o stams da corco caminho para alguma profissionalização mas não querigrora regidade o runtariado que commais seixentos anos istória mantém asejs à xhama da soblidaredade prestada de fomam entar ao nosso país"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": "prad president sen s esrs de tado i e oveno oraz que são prodmais conhecidas o varam aqui omar a smisso importância de trninante ao lo g dastóri de portugal seja a difinição a ão s própi entid nacinal seja no potodca à nossa firmação política plomática n de conte eunidade entenacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "essas unidades de saúdo que tanto sóteca pelos visto as bancadas da direita as que é iseuncial para que as populações abrangidas procada unidade de saúde tem ha uma vos active uma participação importante na defesa de melhores condições nos centos suúdimas hespitais que as cerva"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste conteix a bisdação co o governo desse relatório nesta câma aquatro demaio dois mil e cseis doi meses e quatrovias depois da data exegida porlei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "osseja o patrosiniídea d ugado o socils e as estaxas de vidas passo a pover ser subpotadas pe lo estado tam bé cuante seje tilizado ui sistema de mediação abral nuo sistema de mendiação penal uma nmuniação famiriar aoum sentre dir itragem para resolver confelitos"
+          }
+        ]
+      },
+      "epoch_seconds": 167.246225654
+    },
+    {
+      "epoch": 4,
+      "stage": "pure_ctc",
+      "train_objective": 0.9666621891297804,
+      "train_ctc_loss": 0.9666621891297804,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 796,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.7375280484431193,
+        "cer": 0.3212102421000956,
+        "word_errors": 23994,
+        "reference_words": 32533,
+        "character_errors": 62159,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.5754161746622284,
+        "blank_frame_ratio": 0.262338838246649,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2718413395066118,
+        "mean_blank_logit_margin": -1.4657189029192856,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "esta assenda a reretida transparen ergua à contação pública e niseu secocrectuloi sinco dois mil e sete um regime  sobprer s suacionl itrasitório mas que foi plas problgad o ce c la uraente e o milito e agoramantido co o e cl i trintr m dos mi nlve o e abreciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "firnalmente sobre anassa sa disfação do trnal contas ultopal e penhamento e permamentes previridade da aseblea república e ntervmentara um contino a profeiçomento recionalização melhoria des stemas instrumentos de gestão e controal"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "masque estada poras ve ulamentar mas também concretizar m objectivo consalerado no progâama do governo o sentido da valorizar o trabalho com factor de cidadania não é intensão do governo"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "ma tornando as mae tornando a egeslação abral tornanda a le vasuabral ao mesmo tempo instrumento integração mas também instamento apoio à contidade economia quem a codos a dosáriçe no mumda m teivem melhora minão é aposição de gindicado seuoreuos é prva é provaralmente apoissão do pp"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "que são efectiamete uma restação de trabalho é uma gocera e lalidade e deveser e comatida cond final ontinólia  não eciso queiotamo prgunto jul diseras vess"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.6159420289855072,
+        "cer": 0.19319958311620636,
+        "word_errors": 765,
+        "reference_words": 1242,
+        "character_errors": 1483,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 0.8139311596751213,
+        "blank_frame_ratio": 0.20938179558869213,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.22210544664395376,
+        "mean_blank_logit_margin": -2.168832499997962,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": "aessa respeito podermos asuiro estams dacortolocaminho para alguma  profisionalização mas num cegorando a regidade o untariado que clomais sascentos anos distória mante a sesa àas xhema da sulideraedade prestada de formam empar ao nos país"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": " presida nhs srs de utados iasmens governo razões que são po demis conhecidas varam aque o mar a sumiço m impotâca de terminante ao long da stórioa de portugal seja da difonição da nãssaprópriaidentide nacional seja no curtóca à nossa afirmação política eiplomática no de contaxo dacunidade internacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "dessas unidades de saúdo que tantos hocapelo vistas bancadas da direita mas que é essencial para que as populações abrangidas procadanidade saúde tem ha uma vosa active ma participação importante na defesa de melhores condições neos centro súdeinos hos pitais que as cerva"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste contexo a aindação pelo governo deste relatório nesta acâma aquatro de maio dois mil e seis dois neses e quactro vias depois da data exegivda cor lei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "osseja o patro cinie dv uga o shous e as estaxas de vidas passa u apover ser suportadas pelo estado também cuoanto seja utilizado uem sistema de mediação laboral om sistema de umediação enal ma nemdiação familia aum centr a deirbitragem para resolver confoitos"
+          }
+        ]
+      },
+      "epoch_seconds": 173.34401435600012
+    },
+    {
+      "epoch": 5,
+      "stage": "pure_ctc",
+      "train_objective": 0.8609148817730834,
+      "train_ctc_loss": 0.8609148817730834,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 796,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.7135831309747026,
+        "cer": 0.31158824897294785,
+        "word_errors": 23215,
+        "reference_words": 32533,
+        "character_errors": 60297,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.575194431810963,
+        "blank_frame_ratio": 0.2288038617716822,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2354318452545857,
+        "mean_blank_logit_margin": -2.1649166734855325,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "esta ssenda r retir a transparesergor à contatação pública e inie seu secolocrecto lom sinco dois m e sete om regime o so prer s sencional tra itório masque foi ponos prolga o cr l a quaent o ta a o ito e agora mantido co lei trentr o do mi nal oj apreciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "finalmente  sobreinas sea sadisfação do ternal contas o lo total em penhamento e parmamente s peribiridade a semblia da re pública eminceramentaram contino a profeiçoamento a racionalização e melhoria desistemas e instrumentos de gestão e control"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas que estada por reulamentar mas também concuetizar num objectivo consagrada no progama do governo o sentido de valizar do trabalho com factor de decidadania não é intenção  do governo"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "ma tornando asmas tornando  a legislação laboral tornande a legislação abral ao mesmo tempo instrumente d integração mas também instrmento dapoio à contetidade da economia quem apode recus ar isça no mundo em dese vei melhor a mis ão é a posição dos jindicado europeuros é porda é provavalmente aposisção do que cp"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "que são efectirmente uma crestação de trabalho é uma goceiro ledalidade e deve ser ecoma tida ponefinal onteinal enão eceso que e ota o prguntos jau disárias etes"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.5668276972624798,
+        "cer": 0.17378843147472642,
+        "word_errors": 704,
+        "reference_words": 1242,
+        "character_errors": 1334,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 0.7104664072394371,
+        "blank_frame_ratio": 0.1843740292016154,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.19286361930162205,
+        "mean_blank_logit_margin": -2.8775926307329818,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": "a essa respeito podemos aser ue stams dacor comocaminho paralguma profissionalização mas num caigrorado aorigidade e luntariado que comais seis centos anos de istória mantém a seis às xchama da solideredade prestarda de formama enpar ao noss país"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": " presidente shoras s eja s s ea o erao e razos que são por demis conhessidas levaram aque h mar a sumisso ua importância de trminante ao longo da históriad portugal seja na definição da nosa própriaidentide nacional seja não qu tóca à nossa afirmação políticoa diplomática nuo to conteis atcounid intrnacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "dessas unidades de saúdo que tantos sólca pelos vistosas bancadas da direita mas que é essencial para que as poplações abrangidas procadaunidade de saúde tem a uma vosa activae uma participação importante na defesa de melhores condições os centos saú dias hospitais que ascerve"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste conteixs a aveistação pelo governo deste relatório nesta câmara aquatro de maio dois mil e seis dois messes e quatro dias depois da data exigida por lei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "osseja o patro imidea dvogalao scores e as estaxas de viídas passam a poder e sr suportavais pelo estado tambémo quante seja upilizado um sistema de mediação vaboral um sistema de mediação penal uma mediação familiar au um centra diarbitragem para resolver conflitos"
+          }
+        ]
+      },
+      "epoch_seconds": 173.68662390500003
+    },
+    {
+      "epoch": 6,
+      "stage": "pure_ctc",
+      "train_objective": 0.7813511718730216,
+      "train_ctc_loss": 0.7813511718730216,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 795,
+      "amp_skips": 1,
+      "dev": {
+        "wer": 0.7161036486029569,
+        "cer": 0.3080278014624189,
+        "word_errors": 23297,
+        "reference_words": 32533,
+        "character_errors": 59608,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.5123009924985924,
+        "blank_frame_ratio": 0.20493997922464602,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.20881592001793053,
+        "mean_blank_logit_margin": -2.6244781113096822,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "esta sendo eretir transparene e rigor ontra ação pblica inis seu colocreto eo sim co dos mil e sete um regime o so per seaciona a trasitóio mas qu foi poisos problga e eoli qurento to ito e agora mantido co ca qele rentr o dos mil nve o apreciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "finalmente  sobe inha s sa disfação do ternal contas  lo total em epenhament e parmanente prebidade da assembleia a re pblica em nqterementaram um contino a profeiçoamento aracionalização e melhoria de stemas  instrumentos de gestão e contral"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas que estava por regulamentar mas também concretizar num objectivo consageoraveo no progama do governo no sentido de valrizar o trabalho como fator de cida rania não é intensão do governo"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "maestornando asma estornando  a legislação laboral tor nando a legislação abral ao mesmo temo insrumento de integração mas também instrment apoio à competisidade de economia quem a codo recusariço nom munde em t vrvem mlhoe mistnã é a posição pe egindicado eropenuos ém prova é provaralmente a posissão do qu cp"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "que são efectiramente uma bestação de trabalho é uma docera e ledalidade e deve ser coma tiva com final contnól e nã pesio que se o tnmo ar uno ja di sárias eses"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.5297906602254429,
+        "cer": 0.15945805106826472,
+        "word_errors": 658,
+        "reference_words": 1242,
+        "character_errors": 1224,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 0.6430127769708633,
+        "blank_frame_ratio": 0.15990990990990991,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.1679586803146533,
+        "mean_blank_logit_margin": -3.443658907541617,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": " essa respeito podamos asumi o estamos de cor co o caminho para alguma profissionalização mas não cerigonorando arididade de eluontariado que comomais seixentos anos de fistória mantém ases a xama da solidaredade prestada de forma imtar ao nossos país"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": "presidente senhra i s etados ses eos d overno te rao s que são por demis ce nhecidas olvaram a qui o mar a s misso na iportância de trminante ao longo da istória de portugal sejeam na definição da nosa própria entida a nacional seja no qru toólca à nossa afirmação política de iplomática no e conts a comunidad internacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "dessas unidades de saúde que tanto o saca pelo uvistas bancadas da direita mas que é ssencial para que as proplações abrangid as procadaunidade de saúde temha uma vosa activa e uma participação importante na defesa de melhores condições nos centos saúdimos hospitais que as serve"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste contexto a abeginação pelo gverno deste relatório nesta câmara aquatro demaio dois mil e seios dois s messes e quatro dias depois da data exigida por lei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "oseja o pantraossimi de avogado a fixciolo e as estaxas de vidas passam a poder sr su portadas pel o estado tanmbém quante seja u cilizado em sistema de memdiação na oral um sistema de mendiação enal ma mdiação familiar aum scentr a de arbitragem para resolver conflitos"
+          }
+        ]
+      },
+      "epoch_seconds": 174.63897855300002
+    },
+    {
+      "epoch": 7,
+      "stage": "pure_ctc",
+      "train_objective": 0.7177391449985088,
+      "train_ctc_loss": 0.7177391449985088,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 796,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.6559186057234193,
+        "cer": 0.28717153709014803,
+        "word_errors": 21339,
+        "reference_words": 32533,
+        "character_errors": 55572,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.49397693131075,
+        "blank_frame_ratio": 0.2551313457874359,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2639542192181122,
+        "mean_blank_logit_margin": -1.7901422130617286,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "esta sseda de retir transparêncer rigor à antrapação pblica iniceu se colocrect lei sinc e dois ml e sete um regime m sobrecer oeseacional trnaitório as que fei pos prolgao o que ei qurnt tos mi leito e a goramantido co e e ret m dis mile nove hoje preciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "finalmente sublna se satisfação do tronal contas  tutal em epenhamento e permanento despreioride da assemblia d república em ncrmentar um contino à perefeiçomento  racionalização e melhoria destemas instrumentos de gestão e control"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas que estada por relamentad mas também concretizar no objectivo consagrado no programa do governo o sentido de valorizar o trabalho comofactor de cdania não é intenção do gverno"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "ma tornando asmas tornando  à legislação labral tornano a legisa salaberal ao mesmo tempo instrumente de integração mas também instrmento dapoio à concetsidade a ecomia quem pode redusáriç no mundo em devivem elhor o não é a posição d ginicado seuopeuos éaé provarvalmente a posição do quc"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "que são efectiramente uma prestação de trabalho é uma dorcera elealidade e edeve ser decomadiva condo final fundfinói   não eciso que seu tamo prgundo ja li sras vesses"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.4605475040257649,
+        "cer": 0.14252214695153725,
+        "word_errors": 572,
+        "reference_words": 1242,
+        "character_errors": 1094,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 0.5908178500831127,
+        "blank_frame_ratio": 0.20122708915812365,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.21482343487059638,
+        "mean_blank_logit_margin": -2.57717501920882,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": "a essa respeito podaemos asser ostamos de corco caminho para alguma profissionalização mas nuncagnorano regidade o luntariado que commai seixentos anos histólia mantém sses axcama da solideradade prestavda de formam impara ao nosso país"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": "presidente senhrasisrs e tados sras meros do governo erazõos que são por demais conhecidas lvaram a que ohmar assumiss uma importância de terminante ao longo da hstória de portugal seja na definição da nossa própridentidade nacional seja no que toca à nossa afirmação política diplomática no de context aracoundade internacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "essas unidades de saúde que tanto chaca pelos vistos bancadas da direita mas que é essencial para que as populações abrangidas pro cadaunidade de saúde tenha uma vosa activa uma participação importante na defesa de melhores condições n nos centros de saúdeimos hospitais que a cerva"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste contexto a prenação celo governo deste relatório nesta câma a quatro de maio dois mil e seirs dois s messes e quatro dias depois da data exigida por blei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "oseja o patro simi dia dvougado ofcius e as taxas de vidas passam a poder ser suputavais pelo estado também quando seja utilizado um sistema de mediação maboral um sistema de mediação penal ma memiação familiar a um centro de arbitragem para resolver conflitos"
+          }
+        ]
+      },
+      "epoch_seconds": 173.41699065199987
+    },
+    {
+      "epoch": 8,
+      "stage": "pure_ctc",
+      "train_objective": 0.6650009985223386,
+      "train_ctc_loss": 0.6650009985223386,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 796,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.6419635447084499,
+        "cer": 0.2832183551662662,
+        "word_errors": 20885,
+        "reference_words": 32533,
+        "character_errors": 54807,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.5439114399038247,
+        "blank_frame_ratio": 0.2380527827309036,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2465584062468997,
+        "mean_blank_logit_margin": -2.1950888982440744,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "esta assenda de retir transpare e ser rgor à contrpação pública einiceu se coecrecto ai sim co dois mil e sete um regine me sob rececer se cenal trasitório mas que foi pomsprobrgad cet ei querent tos i ito e agora mantido com ei et dos il e nve o ge apreciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "firalmente é soblina se satisfação do trbnal contas utotal e depenhamentie permanente desprebidade da assembeia da república emnqcurmentara um contino aprfeiçoamento a racionalização e mlhoria de sistemas  instrumentos de gestão e control"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas que estada por relamentar mas também concretizar um objectivo consagrado no progama do governo o sentido de valorizar o trabalho com factor de ecidaraniha não é intenção do governo"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "maistornandoasma tornado a legislação laboral tornando a legislaçaulaboral ao mesmo tempo instrumente e integração mas também instrmente apoio à compeidade da economia quem aqpode rescpusarisse no mune e que vive belhorhm mi não é a posição dp sindicado europeus é porda é provavelmente aposição do cp"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "que são efectermente uma prstação de trabalho é uma grocera eledralidade e deve ser de comadida ponde final ontifinól  enão eces que se tarno pergun e ldi sárias vesses"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.4331723027375201,
+        "cer": 0.12298071912454403,
+        "word_errors": 538,
+        "reference_words": 1242,
+        "character_errors": 944,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 0.5045469105243683,
+        "blank_frame_ratio": 0.18748058403230816,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.19809243019118225,
+        "mean_blank_logit_margin": -2.9548566948001005,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": "a essa respeito podams assimiquestamos da acorcom o caminho para alguma profissionalização mas nuncagrorando rgidade o runtariado que com mais seseixentos anos de istólia mantém asseis aixhama da solideradade prestada de forma impar ao nosso país"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": " presideae shras srs deuados as meis d overno razo que são por demais conhecidas lvaram aqui o mar a sumisse na imprtância de terminante ao long da história de portugal seja na definição da nossa própria dentidade nacional seja no qcetoca à nossa afirmação política diplomática no de context da ceunidade internacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "dessas unidades de saúde que tantos choca pelo uvistas bancadas da direita mas que é essencial para que as populações abrangidas poro cada unidade de saúde tem ha uma vosa activa e uma participação importante na defesa de melhores condições nnos centos e súde os hospitais que as cervem"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste contexto a prindação pelo governo deste relatório nesta a câmara a quatro de maio dedois mil e seis dois messes e quatro dias depois da data exigida por lei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "o seja o patrosiníva d ugado ofciode e as estaxas de vidas passam a poder ser sportadas pelo estado também quanto seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação famioriar a um centre de arbitragem para resolver conflitos"
+          }
+        ]
+      },
+      "epoch_seconds": 173.62275889400007
+    },
+    {
+      "epoch": 9,
+      "stage": "pure_ctc",
+      "train_objective": 0.625899984128217,
+      "train_ctc_loss": 0.625899984128217,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 796,
+      "amp_skips": 0,
+      "dev": {
+        "wer": 0.6272092951772047,
+        "cer": 0.27775624628581763,
+        "word_errors": 20405,
+        "reference_words": 32533,
+        "character_errors": 53750,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.5316816674651443,
+        "blank_frame_ratio": 0.23743618800028884,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.24555649669366086,
+        "mean_blank_logit_margin": -2.3378974036864846,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "estassenda de retir à transparêece rigor à contatação pública e nis seu e colorcreto lei cinco dois mil e sete um reginde m so pr cer s cecional en trasitório mas que foi pois prolgado o qece e querente e i os mil oito e agora mantido co o a e e eiti doi il nove hoge apreciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "finalmente suba se satisfação do trgunal contas ototal e empenhamento e permamentos perderidade da assebli da república emnquerementara um contínuo aprefeiçomento areacionalização e melhoria destemas instrumentos de gestão e control"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "mas que estada por relaementado mas também concretizar o objectivo consagrado no programa do governo o sentido de valorizar o trabalho como factor de cidadrania não é intenção do governo"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "mastrnando asemastornado a legislação labral tornando a legsa ço labral ao mesmo tempo instrumnto integração mas também instrument apoito à conpetidade a economia quem a pode recpusarisse no mune m que ivem milho isão é a posição dos inicado seuropegus épaé provavelmente a posição do que cp"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "que são efectivmente uma pestação de trabalho é uma oceira e legaliae e deve ser de comativa co final ponfinómil  e ão escio que se uta o prguno o isras vesses"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.394524959742351,
+        "cer": 0.11594580510682648,
+        "word_errors": 490,
+        "reference_words": 1242,
+        "character_errors": 890,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 0.49531205743551254,
+        "blank_frame_ratio": 0.18282075178626903,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.193855466217534,
+        "mean_blank_logit_margin": -3.3291017829205316,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": "aessa respeito podemos assuir qestamos dacorco ocaminho para alguma profissionalização mas numncaigrurando regidade e boluntariado que colo mais seixentos anos dehistória mantém a seis à chama da soliredade por estada forma empar ao nosso país"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": "presidente senhras esrs deptados s mãos do governo erazões que são por demais conhecidas levaram aque mar assumisso na iportância de terminante ao longo da história de portugal seja a definição da nossa próprio identidade nacional seja no que toca ào nossa afirmação político de iplomática no tecontexto da comunidade internacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "dessas unidades de saúde que tanto choca peros uvistas bancadas da direita mas que é essencial para que as populações abrangidas por cadaunidade de saúdede tenha uma vosactiva uma participação importante na defesa de melhores condições os centos e saúde os hospitais que a cerve"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste contexo a abegisação que o governo deste relatório nesta câma a quatro de maio e dois mil e seis dois meses e quatro dias depois da data exigida por lei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "osseja o patrocimi dia vogado ofciouso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de m mediação penal ma mediação familiar a um centro de harbitragem para resolver conflitos"
+          }
+        ]
+      },
+      "epoch_seconds": 173.29036559799988
+    },
+    {
+      "epoch": 10,
+      "stage": "pure_ctc",
+      "train_objective": 0.5871829748359769,
+      "train_ctc_loss": 0.5871829748359769,
+      "aux_ce": 0.0,
+      "mean_aux_weight": 0.0,
+      "optimizer_steps": 795,
+      "amp_skips": 1,
+      "dev": {
+        "wer": 0.6372298896505088,
+        "cer": 0.28122884530914916,
+        "word_errors": 20731,
+        "reference_words": 32533,
+        "character_errors": 54422,
+        "reference_characters": 193515,
+        "utterances": 931,
+        "ctc_loss": 1.4587007819901987,
+        "blank_frame_ratio": 0.2469434121574705,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.2582764282915565,
+        "mean_blank_logit_margin": -1.873308978430204,
+        "examples": [
+          {
+            "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+            "prediction": "esta ssenda de retir à transarene ser rigor co ntrapeaçã plica e n seu e corcrecto em scnc dois mil e sete no reginte so pre cer sesonal tracitório as ue fei paos probogado o e e querente o eito e gora mantido com o e ele ent m doi mi nove po e peciação"
+          },
+          {
+            "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+            "prediction": "finalmente  sublina se setisfação do terbnal contas clo total imepenhamento permamentos penebidade da assembleia da república a incerementara um contínuo aperfeiçomento recionalização e melhoria desistemas instrumentos de gestão e control"
+          },
+          {
+            "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+            "prediction": "ms que estada por s relamentado mas também concuetizar no objectivo consagrado no programa do governo no sentido de valorizar o trabalho com factor de cidadania não é intensão do governo"
+          },
+          {
+            "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+            "prediction": "mas tornando asmatrnado a legislação laboral tornando a legisla soalaboral ao mesmo tempo insrumento integração mas também instamento da poio à contetidade da economia quem a code raeduzáris no mundo e dtvive milhoão é a posição do gindicado eurpeus é provavelmente aposição o c"
+          },
+          {
+            "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+            "prediction": "que são efetermente uma prestação de trabalho é uma dosera leralidade e eve ser e comadida ondfinal oninópara nã pecis que tiutar o pergundo sárias vesses"
+          }
+        ]
+      },
+      "train_monitor": {
+        "wer": 0.40177133655394526,
+        "cer": 0.11933298593017197,
+        "word_errors": 499,
+        "reference_words": 1242,
+        "character_errors": 916,
+        "reference_characters": 7676,
+        "utterances": 32,
+        "ctc_loss": 0.45585452020168304,
+        "blank_frame_ratio": 0.20076110593351973,
+        "empty_prediction_ratio": 0.0,
+        "mean_blank_probability": 0.21437275317115936,
+        "mean_blank_logit_margin": -2.5764289777743294,
+        "examples": [
+          {
+            "reference": "a este respeito podemos assumir que estamos de acordo com o caminho para alguma profissionalização mas nunca ignorando a realidade do voluntariado que com mais de seiscentos anos de história mantém acesa a chama da solidariedade prestada de forma ímpar ao nosso país",
+            "prediction": "a essa respeito odemos assemito tamos e acoro o caminho para alguma profissionalização mas nãm que gnuorando aralidade o boluntariado que com mas e ses sentes anos de história mantém seje a chma da solideradade r estara de foma empar ao no país"
+          },
+          {
+            "reference": "razões que são por demais conhecidas levaram a que o mar assumisse uma importância determinante ao longo da história de portugal seja na definição da nossa própria identidade nacional seja no que toca à nossa afirmação político diplomática no contexto da comunidade internacional",
+            "prediction": "senhrrs detados es d o vero eraze que são por dumais co nhecidas lvaram a que o mar a sumisse uma importância de terminante ao longo da história de portugal seja na definição da nossa própria dentidade nacional seja no que toca à nossa afirmação político diplomática no de contexto a eomunidade iternacional"
+          },
+          {
+            "reference": "dessas unidades de saúde o que tanto choca pelos vistos as bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde tenham uma voz activa e uma participação importante na defesa de melhores condições nos centros de saúde e nos hospitais que as servem",
+            "prediction": "dessas unidades de saúde que tantos choca pelos vistas bancadas da direita mas que é essencial para que as populações abrangidas por cada unidade de saúde temnha uma vasa activa e uma participação importante na defesa de melhores condições os cento saúde os hospitais que acervem"
+          },
+          {
+            "reference": "neste contexto a apresentação pelo governo deste relatório nesta câmara a quatro de maio de dois mil e seis dois meses e quatro dias depois da data exigida por lei",
+            "prediction": "neste contexto a abesintação pelo governo deste relatório neste câmara a quatro de maio dois mil e seis dois messes e quatro dias depois da data exigida por lei"
+          },
+          {
+            "reference": "ou seja o patrocínio de advogado oficioso e as taxas devidas passam a poder ser suportadas pelo estado também quando seja utilizado um sistema de mediação laboral um sistema de mediação penal uma mediação familiar ou um centro de arbitragem para resolver conflitos",
+            "prediction": "oseja o patrocimidi a vogado oficioro e as taxas devidas passam poder ser suputadais pelo estado também quanto seja utilizado um sistema de mediação laboral um sistema de umediação pnal na mediação familiar a um centre de harbitragem para resolver conflitos"
+          }
+        ]
+      },
+      "epoch_seconds": 173.460867194
+    }
+  ]
+}

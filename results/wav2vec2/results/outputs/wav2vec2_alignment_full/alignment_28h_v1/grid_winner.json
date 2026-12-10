@@ -1,0 +1,55 @@
+{
+  "signature": "7060d3af8d01165fa94c65bd12f7d108761d3873761f1baf1c6b5f1119e94bd0",
+  "train_hours": null,
+  "trial": 0,
+  "config": {
+    "pretrained_model": "facebook/wav2vec2-base-100k-voxpopuli",
+    "freeze_feature_encoder": true,
+    "gradient_checkpointing": true,
+    "layerdrop": 0.0,
+    "mask_time_prob": 0.0,
+    "mask_time_length": 10,
+    "mask_feature_prob": 0.0,
+    "lr": 3e-05,
+    "head_lr": 0.0003,
+    "dropout": 0.1,
+    "activation_dropout": 0.1
+  },
+  "best_epoch": 5,
+  "dev": {
+    "wer": 0.31939876433160175,
+    "cer": 0.1692530294809188,
+    "word_errors": 10391,
+    "reference_words": 32533,
+    "character_errors": 32753,
+    "reference_characters": 193515,
+    "utterances": 931,
+    "ctc_loss": 1.1216860036690801,
+    "blank_frame_ratio": 0.5402961554816279,
+    "empty_prediction_ratio": 0.0,
+    "mean_blank_probability": 0.54774321564496,
+    "mean_blank_logit_margin": 2.0127225899268892,
+    "examples": [
+      {
+        "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+        "prediction": "esta acenda de retirár transparência em rigor à contratação pública iniciou secundecretolei cinco de dois mil e sete um regime que no sobre porecerio excepcional e transitório mas que foi depois prologado pelo dequreto lei e quarenta e oito dois mil e oito e agora mantido com o decretolei trinta e me dois mil e nove hoje em apreciação"
+      },
+      {
+        "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+        "prediction": "finalmente sublinh asse a satisfação do tribunal de contas plo total empenhamento e permanente disponibilidade da assembleia da república a incrementar um contínuo aperfeiçoamento a racionalização e melhoria dos sistemas de instrumentos de gestão e controlo"
+      },
+      {
+        "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+        "prediction": "mas que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo"
+      },
+      {
+        "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+        "prediction": "mas tornando mas tornandoa legislação laboral tornando a legislação laboral ao mesmo tempo um instrumento de integração mas também um instrumento de apoio à competividade da economia quem é que pode recusar isso no mundo emque divemoh não é a posição dos sindicatos europeus éé aprovavelmente a posição do pcp"
+      },
+      {
+        "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+        "prediction": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final ponto finalenão preciso que sr eputado no pergunto que au dissoe sárias vezes"
+      }
+    ]
+  }
+}

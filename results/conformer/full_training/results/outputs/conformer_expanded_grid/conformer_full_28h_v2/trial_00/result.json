@@ -1,0 +1,60 @@
+{
+  "signature": "b1928307543552f7ca29c7fc100bbded80811e1ee918047b7363eb6c51211df9",
+  "trial": 0,
+  "config": {
+    "dim": 256,
+    "layers": 6,
+    "heads": 4,
+    "ffn_dim": 1024,
+    "conv_kernel": 15,
+    "lr": 0.0007,
+    "dropout": 0.1,
+    "specaugment": true,
+    "scheduler": "plateau"
+  },
+  "epochs_completed": 25,
+  "stopped_early": false,
+  "best_epoch": 25,
+  "best_file": "best_epoch_25.pt",
+  "dev": {
+    "wer": 0.5057633787231427,
+    "cer": 0.23380616489677802,
+    "word_errors": 16454,
+    "reference_words": 32533,
+    "character_errors": 45245,
+    "reference_characters": 193515,
+    "utterances": 931,
+    "ctc_loss": 1.7205729667021303,
+    "blank_frame_ratio": 0.21086428805528243,
+    "empty_prediction_ratio": 0.0,
+    "mean_blank_probability": 0.21378535731055273,
+    "mean_blank_logit_margin": -4.117946462824958,
+    "examples": [
+      {
+        "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+        "prediction": "esta assenda r retir à transparência e rigor à contratação pública e nice so codecreto lei cinco dois mil e sete um regime sobprecer osencional i teransitório mas que ei oposo prologao o u lei quarente e otois mi e ito e agora mantido com o pae ele trnt um dois mil nove poj e apreciação"
+      },
+      {
+        "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+        "prediction": "mente sublina se satisfação do ternal contas lototal immpenhamento e permanentes dipenivilidade da assembleia da república e eincrementaram um contínu aperfeiçomento racionalização melhoria do sistemas e instrumentos de gestão e controlo"
+      },
+      {
+        "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+        "prediction": "mas que estava por relamentar mas também concretizar um objectivo consagrado no programa do governo o sentido de valorizar o trabalho como factor de cideadania não é intenção do governo"
+      },
+      {
+        "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+        "prediction": "mas tornando as ma tornando a a legislação laboral tornando a legisla çãolaboral ao mesmo tempo om instrumento e integração mas também instrumento de apoio à competitidade da economia quem a code recusáriasa no mundo m ui vi e ilholio is ão é a posição dos sindicado europeuvos poé aprovavelmente a posição do qucp"
+      },
+      {
+        "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+        "prediction": "que são efectiramente uma prestação de trabalho é a grucera i legalidade e deve ser d comatida ponto finó finl nãoprciso ue sineta o ergutos sj audisários deses"
+      }
+    ]
+  },
+  "updates": 19892,
+  "amp_skips": 8,
+  "seconds": 4242.192081178001,
+  "peak_gpu_mib": 512.79443359375,
+  "parameters": 9300114
+}

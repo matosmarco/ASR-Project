@@ -1,0 +1,62 @@
+{
+  "signature": "37b48efa03d0fb904f3cb985f18d92ede4dfe2f1c85de59c4dd848e5697d57b8",
+  "trial": 4,
+  "config": {
+    "dim": 256,
+    "layers": 6,
+    "heads": 4,
+    "ffn_dim": 1024,
+    "cgmlp_dim": 1024,
+    "cgmlp_kernel": 31,
+    "merge_kernel": 3,
+    "lr": 0.001,
+    "dropout": 0.1,
+    "specaugment": false,
+    "scheduler": "plateau"
+  },
+  "epochs_completed": 10,
+  "stopped_early": false,
+  "best_epoch": 3,
+  "best_file": "best_epoch_03.pt",
+  "dev": {
+    "wer": 0.9826310225041535,
+    "cer": 0.9951737698220168,
+    "word_errors": 6506,
+    "reference_words": 6621,
+    "character_errors": 38972,
+    "reference_characters": 39161,
+    "utterances": 190,
+    "ctc_loss": 3.0262222139458905,
+    "blank_frame_ratio": 0.9973693683715006,
+    "empty_prediction_ratio": 0.0,
+    "mean_blank_probability": 0.6245984685974569,
+    "mean_blank_logit_margin": 2.2841565381934963,
+    "examples": [
+      {
+        "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+        "prediction": "o"
+      },
+      {
+        "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+        "prediction": "o"
+      },
+      {
+        "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+        "prediction": "o"
+      },
+      {
+        "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+        "prediction": "o"
+      },
+      {
+        "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+        "prediction": "o"
+      }
+    ]
+  },
+  "updates": 2254,
+  "amp_skips": 6,
+  "seconds": 524.8149124200004,
+  "peak_gpu_mib": 643.03466796875,
+  "parameters": 11359890
+}

@@ -1,0 +1,60 @@
+{
+  "signature": "a3a0db6143dada0bb13a54632d14297f223d6136a4adba86d2b9f07c64265fa5",
+  "trial": 4,
+  "config": {
+    "dim": 256,
+    "layers": 6,
+    "heads": 4,
+    "ffn_dim": 1024,
+    "conv_kernel": 15,
+    "lr": 0.001,
+    "dropout": 0.1,
+    "specaugment": false,
+    "scheduler": "plateau"
+  },
+  "epochs_completed": 10,
+  "stopped_early": false,
+  "best_epoch": 10,
+  "best_file": "best_epoch_10.pt",
+  "dev": {
+    "wer": 0.8106026280018124,
+    "cer": 0.36035851995607876,
+    "word_errors": 5367,
+    "reference_words": 6621,
+    "character_errors": 14112,
+    "reference_characters": 39161,
+    "utterances": 190,
+    "ctc_loss": 1.7069043059098092,
+    "blank_frame_ratio": 0.27159194749813087,
+    "empty_prediction_ratio": 0.0,
+    "mean_blank_probability": 0.2733292066674289,
+    "mean_blank_logit_margin": -1.627070672667928,
+    "examples": [
+      {
+        "reference": "mas se o risco de pobreza é elevado e preocupante para a população em geral ele é dramático entre os idosos e atinge fóruns de verdadeiro escândalo quando se refere a crianças e jovens",
+        "prediction": "ma siluiste pruea lovádio preou pante da atuouação geral quelé tra matica nte nos e gosso e teis formos veleid s candau quanda atisas criêeso de s oveis"
+      },
+      {
+        "reference": "presidente senhoras e srs deputados os agricultores portugueses foram os que ficaram mais pobres em dois mil e cinco assim começa a notícia do jornal de negócios de vinte de fevereiro que dá conta da maior descida de rendimento agrícola real por trabalhador entre os vinte e cinco estados membros da união europeia",
+        "prediction": "presidente senhoras e sr deputados os rcu tors portugueses forjns dificar mais pogoes en dois mil essim asincomnessa otíca des reolo nogossos evinte freiro que dá conta da mai o discida derendemente gricuareal po trabalhador e r sintes einestados memos duniouropeia"
+      },
+      {
+        "reference": "presidente senhoras e srs deputados gostaria de realçar três ou quatro pontos deste debate que me parecem importantes em primeiro lugar",
+        "prediction": "ao spresidente presidente enhres rs deputasos postariadveausar r do cotr pontos cm pares em importantes dested mado a primela"
+      },
+      {
+        "reference": "os termos em que ocorreu esta iniciativa desde o primeiro dia da sua organização provam que os deputados do partido socialista estiveram sempre mais preocupados em utilizar a visita a trás os montes para suportar a propaganda do governo do que genuinamente em construir recomendações concretas ao governo vinculando o ao cumprimento dos seus compromissos",
+        "prediction": "ostermos en o cor este iniciativa des o preneir ida soraganização par ov a que o e tas os poatido scialista etider ão se ue mais pro pad e tizar evia daras monts para su portar porpaha da o governo o que regioneinamente em contri cominaçes concuetas ao governo rincolad cumnclo uepiento se s concomios"
+      },
+      {
+        "reference": "s cinquenta milhões de euros que referiu são o resultado das aplicações do próprio fundo se o sr deputado ler com atenção o orçamento verificará que nele está escrito que qualquer saldo",
+        "prediction": "ese inquenta é scinquenta e oi que é se penta est d uàs eferença so reoutada as aplicaçõe do qa fundo o ser utado sé gulatenção u oerçamente de está s cripo que ovimente para alquernçal"
+      }
+    ]
+  },
+  "updates": 2253,
+  "amp_skips": 7,
+  "seconds": 469.5318648069997,
+  "peak_gpu_mib": 512.431640625,
+  "parameters": 9300114
+}

@@ -1,0 +1,26 @@
+{
+  "source": "conformer-falar-alignment-grid.ipynb, executed grid summary",
+  "recorded_trial": 1,
+  "recorded_config": {
+    "dim": 256,
+    "layers": 6,
+    "heads": 4,
+    "ffn_dim": 1024,
+    "conv_kernel": 15,
+    "lr": 0.0007,
+    "dropout": 0.1
+  },
+  "recorded_dev_wer": 0.951342,
+  "recorded_dev_cer": 0.499,
+  "recorded_best_epoch": 5,
+  "selected_config": {
+    "dim": 256,
+    "layers": 6,
+    "heads": 4,
+    "ffn_dim": 1024,
+    "conv_kernel": 15,
+    "lr": 0.0007,
+    "dropout": 0.1
+  },
+  "matches_recorded_winner": true
+}

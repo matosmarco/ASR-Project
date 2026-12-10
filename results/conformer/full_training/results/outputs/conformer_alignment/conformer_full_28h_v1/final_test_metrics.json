@@ -1,0 +1,85 @@
+{
+  "test": {
+    "wer": 0.5997005489935119,
+    "cer": 0.25941250283300993,
+    "word_errors": 36048,
+    "reference_words": 60110,
+    "character_errors": 93857,
+    "reference_characters": 361806,
+    "utterances": 1286,
+    "ctc_loss": 1.4622563320222206,
+    "blank_frame_ratio": 0.2688711469036379,
+    "empty_prediction_ratio": 0.0,
+    "mean_blank_probability": 0.27727897048029626,
+    "mean_blank_logit_margin": -1.8974093395112388,
+    "examples": [
+      {
+        "reference": "apenas visa a reanimação urbana e do mercado do arrendamento é uma proposta de lei justa a qual assenta no princípio da verdade fiscal e de um só valor para a propriedade quanto ao valor do imóvel tem de ser o mesmo para o fisco para a avaliação em termos de hipoteca e para outras avaliações portanto consagra se o princípio da transparência",
+        "prediction": "mas apenas visa à rlhanimação do mercado arendamente renimação urbana é uma proposta de lei de justa assenda no pricípio da verdado fiscal esovaloparaapropedade quanto ao valor do enóvel que tem qde ser o mesmo valor para o fizco para avaliação em termos de boteca e para outraosabaliaçõesportanto cosaras o pricípio da transparência"
+      },
+      {
+        "reference": "senhoras e srs deputados dá me a ideia pelo abandono de membros da bancada do psd de que não correu bem à bancada do psd esta primeira intervenção do seu líder parlamentar o que aliás é normal",
+        "prediction": "snoras e srs dedeputados ha maideia cloabantono do membros de abancada do pd não correu bem abem cada do psdsta primeira intervenção do seu lida parlamentas quelque quealiásque aliás é normal"
+      },
+      {
+        "reference": "sabemos que é da nossa responsabilidade exclusiva a matéria respeitante ao reforço dos poderes de fiscalização das assembleias municipais vamos caminhar no sentido da convergência",
+        "prediction": "sabembos que é da nossa responsabilidade aexclusiva a matéria respeitante ao reforço dos poders de fistalização da assembleias municipais famos caminhar num sentido da convergência"
+      },
+      {
+        "reference": "estado da suborçamentação de serviços públicos que põe em causa a prossecução dos seus objectivos sociais nunca pode ser aquele que por esta via põe em causa a sua autoridade democrática e nunca pode ser necessariamente aquele que quer criar nalgumas zonas uma má imagem pública para privatizar de uma forma mais fácil e inconsequente para o interesse público",
+        "prediction": "umlhor estado no o estado que subore samentação de serviços públicos põe em causa aprsecução do o seus sobjectivos sociais umelhor estado uma é o festado que por esta via põem em causa autoridade democáica do estado umelhor estado não éne ecessariamente aqule que quer criar nalguma jonas uma mai magem pública para privatizar deforma mais fácil eimn consequento popa o eitresse público"
+      },
+      {
+        "reference": "como se sabe a competitividade de uma economia é necessariamente reflexo da competitividade e produtividade do seu tecido empresarial por isso a proposta de lei que o governo hoje aqui nos apresenta adquire ainda uma maior relevância o partido socialista assume hoje como no passado",
+        "prediction": "como sabe a conpetividade eum economia é neseiamente reflexe da conpetividade e proutividade do seu decidempresarial epor isso a proposta de lei queo governo hje equinos apresençe aqui aumnda uma maior relovância o partido socialista a sum hoje como o passado"
+      }
+    ]
+  },
+  "selected_dev": {
+    "wer": 0.6272092951772047,
+    "cer": 0.27775624628581763,
+    "word_errors": 20405,
+    "reference_words": 32533,
+    "character_errors": 53750,
+    "reference_characters": 193515,
+    "utterances": 931,
+    "ctc_loss": 1.5316816674651443,
+    "blank_frame_ratio": 0.23743618800028884,
+    "empty_prediction_ratio": 0.0,
+    "mean_blank_probability": 0.24555649669366086,
+    "mean_blank_logit_margin": -2.3378974036864846,
+    "examples": [
+      {
+        "reference": "esta senda de retirar transparência e rigor à contratação pública iniciou se com o decreto lei número cinco dois mil e sete um regime que começou por ser excepcional e transitório mas que foi depois prorrogado pelo decreto lei número quarenta e oito dois mil e oito e agora mantido com o decreto lei número trinta e um dois mil e nove hoje em apreciação",
+        "prediction": "estassenda de retir à transparêece rigor à contatação pública e nis seu e colorcreto lei cinco dois mil e sete um reginde m so pr cer s cecional en trasitório mas que foi pois prolgado o qece e querente e i os mil oito e agora mantido co o a e e eiti doi il nove hoge apreciação"
+      },
+      {
+        "reference": "finalmente sublinha se a satisfação do tribunal de contas pelo total empenhamento e permanente disponibilidade da assembleia da república em incrementar um contínuo aperfeiçoamento racionalização e melhoria dos sistemas e instrumentos de gestão e controlo",
+        "prediction": "finalmente suba se satisfação do trgunal contas ototal e empenhamento e permamentos perderidade da assebli da república emnquerementara um contínuo aprefeiçomento areacionalização e melhoria destemas instrumentos de gestão e control"
+      },
+      {
+        "reference": "que estava por regulamentar mas também concretizar um objectivo consagrado no programa do governo no sentido de valorizar o trabalho como factor de cidadania não é intenção do governo",
+        "prediction": "mas que estada por relaementado mas também concretizar o objectivo consagrado no programa do governo o sentido de valorizar o trabalho como factor de cidadrania não é intenção do governo"
+      },
+      {
+        "reference": "o a ao mesmo tempo num instrumento de integração e também num instrumento de apoio à competitividade da economia quem é que pode recusar isso no mundo em que vivemos não é a posição dos sindicatos europeus é provavelmente a posição do pcp",
+        "prediction": "mastrnando asemastornado a legislação labral tornando a legsa ço labral ao mesmo tempo instrumnto integração mas também instrument apoito à conpetidade a economia quem a pode recpusarisse no mune m que ivem milho isão é a posição dos inicado seuropegus épaé provavelmente a posição do que cp"
+      },
+      {
+        "reference": "que são efectivamente uma prestação de trabalho é uma grosseira ilegalidade e deve ser combatida ponto final não preciso que o sr deputado me coloque essa questão pois já o disse várias vezes",
+        "prediction": "que são efectivmente uma pestação de trabalho é uma oceira e legaliae e deve ser de comativa co final ponfinómil  e ão escio que se uta o prguno o isras vesses"
+      }
+    ]
+  },
+  "configuration": {
+    "dim": 256,
+    "layers": 6,
+    "heads": 4,
+    "ffn_dim": 1024,
+    "conv_kernel": 15,
+    "lr": 0.0007,
+    "dropout": 0.1
+  },
+  "best_epoch": 9,
+  "checkpoint_sha256": "561bb39cf030a63ca6e6b3bc932e00fc0ecb3e5e2d43ff69e77f287ee3573b18"
+}
